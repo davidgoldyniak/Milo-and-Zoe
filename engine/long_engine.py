@@ -311,7 +311,63 @@ def draw_long(x,sc,t,d,T):
     if a=="party" and st in("rainbow","pond"): frog(x,900,850,T,"happy");beaver(x,1700,900,T,False)
     if a in("sit","end") and i>=30: frog(x,1330,850,T,"happy");beaver(x,1700,900,T,False)
     if a=="walk" and i in(23,24): frog(x,1500,850-abs(math.sin(T*5))*70,T,"happy")
+    fireflies_overlay(x,i,t,d,T)
     flakes(x,st,T,1);weather(x,st,T,1)
+
+def ffly(x,px,py,T,k=1,glow=1.0,n=0):
+    ph=T*7+n*1.7
+    if glow>0:
+        g=glow*(.75+.25*math.sin(ph))
+        for r_,al in ((70,.10),(44,.18),(26,.30)):
+            x.arc(px,py+10*k,r_*k*g,0,6.29);rgb(x,"E8FF6A",al*glow);x.fill()
+    wing=math.sin(ph*3)*.5
+    ell(x,px-9*k,py-8*k,10*k,5*k,"E9F3FF",-.6+wing);ell(x,px+9*k,py-8*k,10*k,5*k,"E9F3FF",.6-wing)
+    ell(x,px,py,8*k,12*k,"4A3A2E")
+    ell(x,px,py+11*k,7*k,8*k,"F6FF7A" if glow>.3 else "8A8F5A")
+    if glow>.3: ell(x,px,py+11*k,4*k,5*k,"FFFFFF")
+def jar(x,px,py,glow,T,n=0):
+    if glow>0:
+        g=glow*(.85+.15*math.sin(T*4+n))
+        x.arc(px,py-24,70*g,0,6.29);rgb(x,"FFE98A",.22*glow);x.fill()
+        x.arc(px,py-24,42*g,0,6.29);rgb(x,"FFE98A",.35*glow);x.fill()
+    ell(x,px,py-24,24,32,"DDEFF5");ell(x,px,py-20,18,25,"FFF3A8" if glow>.4 else "B7C7CC")
+    ell(x,px,py-58,18,6,"8B5A2B");ell(x,px-8,py-30,3,12,"FFFFFF")
+def log(x,px,py):
+    ell(x,px,py,150,62,"7A4E2B");ell(x,px,py+8,150,54,"6A4222");ell(x,px-118,py,34,58,"3B2414");ell(x,px-118,py,22,42,"1E120A")
+    ell(x,px-122,py,42,64,"A8794A",0);ell(x,px-118,py,30,50,"1E120A")
+def fireflies_overlay(x,i,t,d,T):
+    if i in range(9,14) or i in range(23,27):
+        log(x,1780 if i<19 else 1560,905)
+    if i>=27 and i<=32:
+        x.set_source_rgba(.05,.05,.2,.28);x.paint()
+    # scene specific fireflies
+    cnt=0;gl=0;pos="log"
+    if i in(10,11,12,13): cnt=3;gl=.05
+    if i in(14,15,16,17,18,19,20,21,22): cnt=3;gl=.05;pos="near"
+    if i==23: cnt=5;gl=.05
+    if i==24: cnt=5;gl=.12
+    if i==25: cnt=6;gl=lerp(.1,1,t/d)
+    if i==26: cnt=9;gl=1
+    if i in(27,28,29,30): cnt=14;gl=1;pos="fly"
+    if i in(31,32,33): cnt=12;gl=1;pos="fly"
+    if i==34: cnt=8;gl=1;pos="fly"
+    for n in range(cnt):
+        if pos=="log": lx=1680 if i<19 else 1460;px=lx+(n*53)%130+math.sin(T*1.5+n)*14;py=800-(n*37)%70+math.cos(T*2+n)*10
+        elif pos=="near": px=1500+(n*97)%300+math.sin(T*1.2+n)*20;py=620+(n*61)%140+math.cos(T*1.6+n)*16
+        else: px=(n*271+T*35*(1+n%3*.3))%2000-40;py=330+(n*113)%420+math.sin(T*1.3+n*2)*50
+        if i==25 and pos=="log": pass
+        g=gl if not (i==25) else min(1,max(0,gl*(1.2-n*.12)))
+        ffly(x,px,py,T,1.5 if pos!="fly" else 1.7,g,n)
+    # jars
+    if i in(21,22): jg=lerp(0,1,t/d) if i==21 else 1
+    elif i>=23: jg=1
+    else: jg=-1
+    if jg>=0:
+        cntj=5 if i==21 else (8 if i==22 else 9)
+        for n in range(cntj):
+            jx=140+n*(1650/(cntj-1)) if i!=21 else 700+n*220
+            jar(x,jx,948,jg*(1 if (i>=22 or n<=t/d*cntj) else .0),T,n)
+
 mouth_k=[0]
 _m=mouth
 def mouth(x,mx,my,mood,talk=0): _m(x,mx,my,mood,mouth_k[0])
