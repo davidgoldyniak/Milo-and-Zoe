@@ -2,43 +2,44 @@ import math, sys, os, subprocess, wave, numpy as np, pickle
 src=open('r2.py').read(); exec(src[:src.index('SR=44100')])
 SR=44100
 # scene: (setting, action, "sentence|sentence", sounds[(t,kind)])
-S=[('meadow', 'title', 'Zoe and Milo, and the Silent Pond.', [(1, 'chirp')]),
-('meadow', 'wake', 'It was a sunny summer morning, and Zoe and Milo were in the meadow.|“Let us visit Fiona at the pond,” said Zoe.', [(3, 'f'), (6, 'h')]),
-('meadow', 'meet', 'Milo picked a bunch of sweet flowers for their friend.|Zoe packed a basket of ripe berries.', [(2, 'h'), (6, 'f')]),
-('meadow', 'walk', 'They skipped through the tall grass, humming a happy song.|Pip fluttered above, showing them the way.', [(1, 'steps'), (4, 'peep'), (7, 'steps')]),
-('forest', 'walk', 'The forest path was cool and green.|A gentle breeze moved the leaves.', [(1, 'steps'), (4, 'wind'), (7, 'steps')]),
-('forest', 'walk', 'They crossed a little stream and counted the colorful stones.|Milo found a smooth blue one and tucked it into the basket.', [(1, 'steps'), (3, 'splash'), (7, 'h')]),
-('hill', 'sit', 'At the top of the hill, they stopped to rest.|“Listen,” said Milo. “Something is not right.”', [(2, 'f'), (6, 'h')]),
-('hill', 'sit', 'Usually they could hear the frogs singing from here.|But today, everything was strangely quiet.', [(1, 'wind'), (5, 'wind')]),
-('meadow', 'walk', 'They hurried down toward the pond.|Their hearts beat a little faster.', [(1, 'steps'), (4, 'steps'), (7, 'steps')]),
-('pond', 'frogidle', 'At the pond, Fiona sat alone on a lily pad.|She looked small and a little sad.', [(1, 'ribbit'), (5, 'sad')]),
-('pond', 'frogidle', '“Fiona, what is wrong?” asked Zoe.|“The pond has lost its voice,” whispered Fiona.', [(1, 'f'), (5, 'ribbit')]),
-('pond', 'frogidle', '“The water stopped flowing, and my froggy friends moved away.|Now there is nobody left to sing with.”', [(2, 'ribbit'), (6, 'sad')]),
-('pond', 'frogidle', 'Milo looked at the still, green water.|“Where does the pond get its water?” he asked.', [(1, 'h'), (5, 'h')]),
-('pond', 'frogidle', '“From the stream in the forest,” said Fiona.|“Then let us go and check!” said Zoe.', [(1, 'ribbit'), (5, 'f')]),
-('forest', 'walk', 'Fiona hopped ahead, and Pip flew above the trees.|They followed the stream upward, along the mossy bank.', [(1, 'steps'), (3, 'ribbit'), (7, 'steps')]),
-('forest', 'walk', 'The stream grew smaller and smaller, until it was almost dry.|“There must be something blocking it,” said Milo.', [(1, 'steps'), (5, 'h'), (8, 'steps')]),
-('forest', 'walk', 'Then they saw it: a huge fallen branch lay across the water.|Leaves and mud were piled up against it.', [(1, 'steps'), (4, 'wind')]),
-('forest', 'walk', 'Zoe pushed, Milo pushed, and Fiona pushed too.|But the branch did not move at all.', [(1, 'f'), (3, 'h'), (5, 'ribbit')]),
-('forest', 'walk', '“We need help,” said Milo.|“Pip, can you fetch Bruno?”', [(1, 'h'), (4, 'peep')]),
-('forest', 'walk', 'Pip zoomed away like a little blue arrow.|And before long, he came back with Bruno the beaver.', [(1, 'peep'), (5, 'beaver')]),
-('forest', 'walk', '“Leave it to me,” said Bruno.|With his strong teeth, he gnawed the branch in two.', [(1, 'beaver'), (5, 'steps')]),
-('forest', 'walk', 'Crack! The big branch broke apart.|Together they pushed the pieces to the side.', [(0, 'thunder'), (4, 'steps')]),
-('forest', 'walk', 'Whoosh! The water rushed down the stream, bubbling and splashing.|“It is flowing again!” cheered Fiona.', [(0, 'splash'), (2, 'splash'), (5, 'ribbit')]),
-('pond', 'frogidle', 'They hurried back to the pond just in time to see it fill.|The water sparkled in the sunshine.', [(1, 'steps'), (5, 'twinkle')]),
-('pond', 'frogidle', 'Fiona jumped into the cool, clear water.|“Ribbit!” she sang, as loud as she could.', [(1, 'splash'), (4, 'ribbit'), (6, 'ribbit')]),
-('pond', 'frogidle', 'One by one, her froggy friends came hopping back.|Ribbit, ribbit, ribbit! The whole pond began to sing.', [(1, 'ribbit'), (3, 'ribbit'), (5, 'ribbit'), (7, 'ribbit')]),
-('pond', 'party', 'Zoe clapped, and Milo danced in a happy circle.|Even Pip joined in with a cheerful whistle.', [(1, 'f'), (3, 'h'), (6, 'peep')]),
-('pond', 'party', 'Bruno slapped his tail on the water, boom, boom, boom.|It was the best song the pond had ever heard.', [(1, 'splash'), (3, 'beaver'), (6, 'ribbit')]),
-('pond', 'party', '“Thank you, my friends,” said Fiona.|“You gave the pond its voice again.”', [(1, 'ribbit'), (5, 'f')]),
-('pond', 'party', 'Zoe spread the blanket, and they shared the berries and flowers.|And the pond sang for them all afternoon.', [(2, 'f'), (5, 'h'), (8, 'ribbit')]),
-('dusk', 'sit', 'As the sun began to set, the sky turned orange and pink.|The frogs sang a soft lullaby.', [(2, 'peep'), (6, 'ribbit')]),
-('dusk', 'sit', '“Every voice matters,” said Milo.|“And friends make every song sound sweeter.”', [(1, 'h'), (5, 'f'), (7, 'twinkle')]),
-('night', 'sit', 'Soon the stars came out, one by one.|The friends sat close and listened to the quiet music.', [(1, 'hoot'), (5, 'ribbit'), (8, 'twinkle')]),
-('night', 'end', 'Goodnight, Zoe. Goodnight, Milo.|Goodnight, Fiona and Pip and Bruno. Sleep tight.', [(4, 'ribbit'), (6, 'snore'), (8, 'snore')]),
+S=[('meadow','title','Zoe and Milo, and the Firefly Lanterns.',[(1,'chirp')]),
+('dusk','wake','It was a warm evening, and Zoe and Milo were getting ready for Lantern Night.|“Every year the fireflies light up the whole meadow,” said Zoe.',[(3,'f'),(6,'h')]),
+('dusk','meet','Milo carried a basket of honey cakes.|Zoe tied a ribbon on her little paper lantern.',[(2,'h'),(6,'f')]),
+('dusk','walk','They walked to the edge of the meadow to wait for the first glow.|Pip sat on Zoe’s shoulder, humming softly.',[(1,'steps'),(4,'peep'),(7,'steps')]),
+('night','walk','The sun went down, but no lights appeared.|Not a single firefly twinkled in the grass.',[(1,'steps'),(4,'wind')]),
+('night','walk','“That is odd,” said Milo.|“They are never late.”',[(1,'h'),(4,'wind')]),
+('night','sit','They climbed the hill to look over the meadow.|Everything was dark and quiet.',[(2,'f'),(6,'wind')]),
+('night','sit','“Maybe they need our help,” said Zoe.|“Let us go and find them.”',[(1,'f'),(5,'h')]),
+('night','walk','They followed a tiny trail of sparkling dust through the grass.|It led all the way to the old pond.',[(1,'steps'),(4,'twinkle'),(7,'steps')]),
+('dusk','frogidle','At the pond, Fiona sat beside a big hollow log.|“Shh,” she whispered. “Listen.”',[(1,'ribbit'),(5,'wind')]),
+('dusk','frogidle','“The fireflies are hiding inside,” said Fiona.|“The loud thunder last night scared them.”',[(1,'ribbit'),(5,'sad')]),
+('dusk','frogidle','Tiny voices came from the log.|“We are too scared to shine,” they said.',[(1,'twinkle'),(5,'sad')]),
+('dusk','frogidle','Zoe knelt down beside the log.|“It is okay to be scared,” she said gently.',[(1,'f'),(5,'f')]),
+('dusk','frogidle','Milo smiled. “We will stay right here with you.|You do not have to be brave all alone.”',[(1,'h'),(5,'h')]),
+('night','walk','The fireflies peeked out, one by one.|“But the meadow is so big and so dark,” said the smallest one.',[(1,'twinkle'),(5,'sad')]),
+('night','walk','“Let us make a path of lanterns,” said Zoe.|“Then you can follow the light.”',[(1,'f'),(5,'steps')]),
+('night','walk','They gathered little jars and shiny stones.|Milo polished each jar until it sparkled.',[(1,'steps'),(3,'h'),(6,'steps')]),
+('night','walk','But the jars were still dark inside.|“We need something to make them glow,” said Milo.',[(1,'h'),(5,'wind')]),
+('night','walk','Zoe thought for a moment.|“Pip, can you fetch Bruno? He keeps the glowing moss!”',[(1,'f'),(5,'peep')]),
+('night','walk','Pip zoomed away like a little blue arrow.|And before long, he came back with Bruno the beaver.',[(1,'peep'),(5,'beaver')]),
+('night','walk','“I have just what you need,” said Bruno.|He opened a little pouch of soft, glowing moss.',[(1,'beaver'),(5,'twinkle')]),
+('night','walk','They put a pinch of moss in every jar.|Slowly, the jars began to glow.',[(1,'steps'),(4,'twinkle'),(7,'twinkle')]),
+('night','walk','Bruno carried the jars with his strong paws.|They set them in a long line, all the way to the meadow.',[(1,'beaver'),(4,'steps'),(7,'steps')]),
+('dusk','frogidle','Back at the log, the path of jars shimmered in the dusk.|The fireflies watched with wide eyes.',[(1,'steps'),(4,'twinkle')]),
+('dusk','frogidle','“It is so pretty,” whispered the smallest firefly.|“I think I can try now.”',[(1,'twinkle'),(5,'ribbit')]),
+('dusk','frogidle','She took a deep breath and glowed, just a little.|Then another firefly glowed, and another.',[(1,'twinkle'),(4,'twinkle'),(7,'twinkle')]),
+('dusk','frogidle','Soon the whole log was full of tiny golden lights.|Fiona clapped her little green hands.',[(1,'twinkle'),(4,'ribbit'),(7,'ribbit')]),
+('dusk','party','The fireflies flew out in a shining cloud.|They danced above the meadow and over the jars.',[(1,'twinkle'),(4,'peep'),(7,'twinkle')]),
+('dusk','party','Zoe waved her paper lantern, and Milo twirled around.|Pip whistled along to the music.',[(1,'f'),(3,'h'),(6,'peep')]),
+('dusk','party','“Thank you, friends,” said the smallest firefly.|“You helped me find my light.”',[(1,'twinkle'),(5,'f')]),
+('dusk','party','They shared the honey cakes under the glowing sky.|It was the best Lantern Night ever.',[(2,'h'),(5,'f'),(8,'ribbit')]),
+('dusk','sit','The meadow shimmered like a sea of stars.|Everyone sat together and watched the lights.',[(2,'peep'),(6,'twinkle')]),
+('dusk','sit','“Sometimes we just need a friend beside us,” said Zoe.|“Then even the smallest light can shine.”',[(1,'f'),(5,'h'),(7,'twinkle')]),
+('night','sit','The fireflies drifted slowly through the night.|The friends yawned and snuggled close.',[(1,'hoot'),(5,'ribbit'),(8,'twinkle')]),
+('night','end','Goodnight, Zoe. Goodnight, Milo.|Goodnight, Fiona and Pip and Bruno. Sleep tight.',[(4,'ribbit'),(6,'snore'),(8,'snore')]),
 ]
 # narration
-if os.path.exists("long4/sp.pkl"): speech=pickle.load(open("long4/sp.pkl","rb"))
+if os.path.exists("long5/sp.pkl"): speech=pickle.load(open("long5/sp.pkl","rb"))
 else:
     from kokoro_onnx import Kokoro
     k=Kokoro("/home/claude/tts/kokoro-v1.0.onnx","/home/claude/tts/voices-v1.0.bin");speech=[]
@@ -48,7 +49,7 @@ else:
             a,sr=k.create(l,voice="af_heart",speed=.86,lang="en-us")
             parts.append(np.interp(np.arange(int(len(a)*SR/sr))*sr/SR,np.arange(len(a)),a).astype(np.float32))
         speech.append(parts)
-    pickle.dump(speech,open("long4/sp.pkl","wb"))
+    pickle.dump(speech,open("long5/sp.pkl","wb"))
 DUR=[];CAP=[]
 for sc,p in zip(S,speech):
     at=.7;c_=[]
@@ -339,12 +340,12 @@ def frame(s,i,t):
     if f>0: x.set_source_rgba(0,0,0,min(1,f));x.paint()
     s.flush()
 def render(i):
-    out=f"long4/s{i:02d}.mp4"
+    out=f"long5/s{i:02d}.mp4"
     if os.path.exists(out): return
     s=c.ImageSurface(c.FORMAT_ARGB32,W,H)
-    p=subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt bgra -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -threads 1 long4/tmp{i}.mp4".split(),stdin=subprocess.PIPE)
+    p=subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt bgra -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -threads 1 long5/tmp{i}.mp4".split(),stdin=subprocess.PIPE)
     for n in range(int(DUR[i]*FPS)): frame(s,i,n/FPS);p.stdin.write(bytes(s.get_data()))
-    p.stdin.close();assert p.wait()==0;os.rename(f"long4/tmp{i}.mp4",out)
+    p.stdin.close();assert p.wait()==0;os.rename(f"long5/tmp{i}.mp4",out)
 def sound():
     code=src[src.index('def sfx'):src.index('speech=voice()')]
     g={"np":np,"SR":SR};exec(code,g);old=g["sfx"];rng=np.random.default_rng(3)
@@ -393,18 +394,18 @@ def sound():
     act=(np.abs(v)>.01).astype(float);cs=np.concatenate([[0],np.cumsum(act)]);h=SR//6;idx=np.arange(N)
     act=np.clip((cs[np.minimum(N,idx+h)]-cs[np.maximum(0,idx-h)])/h,0,1)
     v*=.8/np.abs(v).max();mix=v+m*(.75-.42*act)+fx*(1-.45*act);mix*=min(1,.95/np.abs(mix).max());mix[-SR*3:]*=np.linspace(1,0,SR*3)
-    w=wave.open("long4/a.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype(np.int16).tobytes());w.close()
+    w=wave.open("long5/a.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype(np.int16).tobytes());w.close()
 if __name__=="__main__":
     cmd=sys.argv[1]
     if cmd=="test":
         print("total",start[-1])
         s=c.ImageSurface(c.FORMAT_ARGB32,W,H)
         ids=[int(a) for a in sys.argv[2:]]
-        for n,i in enumerate(ids): frame(s,i,DUR[i]*.7);s.write_to_png(f"long4/t{n}.png")
+        for n,i in enumerate(ids): frame(s,i,DUR[i]*.7);s.write_to_png(f"long5/t{n}.png")
         rows=(len(ids)+2)//3
-        subprocess.run(f"ffmpeg -v error -y -i long4/t%d.png -vf scale=640:-1,tile=3x{rows} -frames:v 1 long4/sheet.png",shell=True,check=True)
+        subprocess.run(f"ffmpeg -v error -y -i long5/t%d.png -vf scale=640:-1,tile=3x{rows} -frames:v 1 long5/sheet.png",shell=True,check=True)
     elif cmd=="render":
         for i in range(int(sys.argv[2]),len(S),2): render(i)
     else:
-        sound();open("long4/l.txt","w").write("".join(f"file 's{i:02d}.mp4'\n" for i in range(len(S))))
-        subprocess.run("ffmpeg -v error -y -f concat -safe 0 -i long4/l.txt -i long4/a.wav -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart long4/Zoe_Milo_Silent_Pond.mp4",shell=True,check=True)
+        sound();open("long5/l.txt","w").write("".join(f"file 's{i:02d}.mp4'\n" for i in range(len(S))))
+        subprocess.run("ffmpeg -v error -y -f concat -safe 0 -i long5/l.txt -i long5/a.wav -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart long5/Zoe_Milo_Firefly_Lanterns.mp4",shell=True,check=True)

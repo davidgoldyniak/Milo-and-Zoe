@@ -6,7 +6,7 @@ Output: ~5 min 1920x1080 mp4, English narration (Kokoro af_heart), burnt-in capt
 ## Setup (fresh session)
 pip install --break-system-packages cairocffi kokoro-onnx soundfile onnxruntime numpy; need ffmpeg.
 Model files to /home/claude/tts: kokoro-v1.0.onnx, voices-v1.0.bin (from github.com/thewh1teagle/kokoro-onnx releases, model-files-v1.0).
-Copy engine/long_engine.py to work dir as longN.py; replace "long4/" paths with "longN/" and the output name.
+Copy engine/long_engine.py to work dir as longN.py; replace "long5/" paths with "longN/" and the output name.
 
 ## Make an episode
 1. Write NEW story: replace the list S=[...] in the file. Each scene is (setting, action, "line1|line2", [(sec,"sfx"),...]).
@@ -21,3 +21,9 @@ Copy engine/long_engine.py to work dir as longN.py; replace "long4/" paths with 
 7. YouTube Studio (Claude in Chrome, needs PC on): AI content = Yes, video language English (Australia), upload subtitles sk/cs/de/es (Studio translations page, "S casovanim"). Then set public via youtube_update_video_details.
    If Chrome is unavailable: leave the video UNLISTED and tell the user what is missing (never public without AI disclosure).
 8. Delete episode mp4 from the repo afterwards if size grows (git history keeps it).
+
+## Update (ep5 learnings)
+- engine/long_engine.py is now the episode 5 file (settings per scene: night/dusk look right for evening stories; dusk has no pond or frog in party scenes, so avoid mentioning the pond there).
+- Subtitle languages must first be added in Studio > Titulky > "Pridat jazyk" (Nemcina, Slovencina, Cestina, Spanielcina). Then per language: click the row's pencil, "Nahrat subor", radio "S casovanim", "Pokracovat", find the file-input in the dialog "Vyberte typ suboru s titulkami" (ref changes each time), file_upload the srt (sk/cs/de/es from subsN/), click "Zverejnit" at about (1087,79).
+- Facebook: facebook_organic_create_video_post (account 1550067841519818) with the raw GitHub URL works (full video).
+- TikTok (account zoe_and_milo): Windsor refuses GitHub URLs (not a verified domain; support ticket 77822903 sent). Workaround: make a 640x360 copy under 3.8 MB: ffmpeg -i in.mp4 -vf scale=640:360 -c:v libx264 -preset slow -b:v 52k -maxrate 66k -bufsize 132k -pix_fmt yuv420p -c:a aac -b:a 32k -ac 1 -ar 24000 tt.mp4 ; open tiktok.com/tiktokstudio/upload in Chrome (must be logged in as zoe_and_milo), file_upload into the hidden file-input, set caption, expand "Zobrazit viac", switch ON "Obsah vytvoreny pomocou AI", click "Zverejnit". TikTok then reviews the video before it becomes public.

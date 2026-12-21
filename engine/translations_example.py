@@ -1,277 +1,282 @@
 L={
-"sk":"""Zoe a Milo a tichý rybník.
-Bolo slnečné letné ráno a Zoe s Milom boli na lúke.
-„Poďme navštíviť Fionu pri rybníku,“ povedala Zoe.
-Milo natrhal kyticu sladkých kvetov pre svoju kamarátku.
-Zoe zbalila košík zrelých lesných plodov.
-Poskakovali vysokou trávou a hmkali veselú pesničku.
-Pip poletoval nad nimi a ukazoval im cestu.
-Lesný chodník bol chladný a zelený.
-Lístím sa jemne pohýnal vánok.
-Prešli cez potôčik a počítali farebné kamienky.
-Milo našiel hladký modrý kamienok a schoval ho do košíka.
-Na vrchu kopca sa zastavili oddýchnuť si.
-„Počúvaj,“ povedal Milo. „Niečo nie je v poriadku.“
-Odtiaľto zvyčajne počuli spievať žaby.
-Ale dnes bolo všade čudne ticho.
-Poponáhľali sa dolu k rybníku.
-Srdcia im bili trochu rýchlejšie.
-Pri rybníku sedela Fiona sama na leknovom liste.
-Vyzerala malá a trochu smutná.
-„Fiona, čo sa stalo?“ spýtala sa Zoe.
-„Rybník stratil hlas,“ zašepkala Fiona.
-„Voda prestala tiecť a moje žabie kamarátky odišli.
-Teraz už nemám s kým spievať.“
-Milo hľadel na pokojnú zelenú vodu.
-„Odkiaľ sa do rybníka berie voda?“ spýtal sa.
-„Z potoka v lese,“ povedala Fiona.
-„Tak sa poďme pozrieť!“ povedala Zoe.
-Fiona poskakovala pred nimi a Pip letel nad stromami.
-Šli hore potokom po machom porastenom brehu.
-Potok bol stále menší, až bol takmer suchý.
-„Určite niečo bráni vode,“ povedal Milo.
-Vtom to uvideli: cez vodu ležala obrovská spadnutá konárina.
-Bolo na nej nahrnuté lístie a blato.
-Zoe tlačila, Milo tlačil a tlačila aj Fiona.
-Ale konár sa ani nepohol.
-„Potrebujeme pomoc,“ povedal Milo.
-„Pip, vieš zavolať Bruna?“
+"sk":"""Zoe a Milo a svetluškové lampióny.
+Bol teplý večer a Zoe s Milom sa chystali na Noc lampiónov.
+„Každý rok svetlušky rozsvietia celú lúku,“ povedala Zoe.
+Milo niesol košík medových koláčikov.
+Zoe uviazala stuhu na svoj malý papierový lampión.
+Došli na okraj lúky a čakali na prvé žiarenie.
+Pip sedel Zoe na pleci a potichu si hmkal.
+Slnko zapadlo, ale nezjavili sa žiadne svetielka.
+V tráve nezablikala ani jedna svetluška.
+„To je čudné,“ povedal Milo.
+„Nikdy nemeškajú.“
+Vyšli na kopec, aby si prezreli lúku.
+Všetko bolo tmavé a tiché.
+„Možno potrebujú našu pomoc,“ povedala Zoe.
+„Poďme ich nájsť.“
+Išli po drobnej stope trblietavého prachu cez trávu.
+Viedla ich až k starému rybníku.
+Pri rybníku sedela Fiona vedľa veľkého dutého kmeňa.
+„Pst,“ zašepkala. „Počúvajte.“
+„Svetlušky sa schovali vnútri,“ povedala Fiona.
+„Včerajší hlasný hrom ich vystrašil.“
+Z kmeňa sa ozývali drobné hlásky.
+„Bojíme sa svietiť,“ povedali.
+Zoe si kľakla k dutému kmeňu.
+„Je v poriadku báť sa,“ povedala jemne.
+Milo sa usmial. „Zostaneme tu s vami.
+Nemusíte byť odvážne sami.“
+Svetlušky jedna po druhej vykukli von.
+„Ale lúka je taká veľká a tmavá,“ povedala najmenšia.
+„Urobme cestičku z lampiónov,“ povedala Zoe.
+„Potom budete môcť ísť za svetlom.“
+Pozbierali malé poháre a lesklé kamienky.
+Milo vyleštil každý pohár, až sa leskol.
+Ale poháre boli vo vnútri stále tmavé.
+„Potrebujeme niečo, čo ich rozžiari,“ povedal Milo.
+Zoe sa na chvíľu zamyslela.
+„Pip, prines Bruna! Má žiarivý mach!“
 Pip odletel ako malý modrý šíp.
 A čoskoro sa vrátil s bobrom Brunom.
-„Nechajte to na mňa,“ povedal Bruno.
-Silnými zubami prehryzol konár na dve časti.
-Prask! Veľký konár sa rozlomil.
-Spolu odtlačili kusy nabok.
-Vŕŕš! Voda sa rozbehla potokom, bublala a špliechala.
-„Tečie to znova!“ jasala Fiona.
-Pribehli k rybníku práve, keď sa napĺňal.
-Voda sa trblietala na slnku.
-Fiona skočila do chladnej, čistej vody.
-„Kvak!“ zaspievala, ako najhlasnejšie vedela.
-Jedna po druhej sa vracali jej žabie kamarátky.
-Kvak, kvak, kvak! Celý rybník sa rozospieval.
-Zoe tlieskala a Milo tancoval v radostnom kruhu.
-Aj Pip sa pridal veselým pískaním.
-Bruno plieskal chvostom po vode, bum, bum, bum.
-Bola to najkrajšia pieseň, akú rybník kedy počul.
-„Ďakujem vám, priatelia,“ povedala Fiona.
-„Vrátili ste rybníku jeho hlas.“
-Zoe rozprestrela deku a zjedli lesné plody aj kvety.
-A rybník im spieval celé popoludnie.
-Keď slnko začalo zapadať, obloha sa zafarbila do oranžova a ružova.
-Žaby spievali tichú uspávanku.
-„Každý hlas je dôležitý,“ povedal Milo.
-„A s priateľmi znie každá pieseň krajšie.“
-Čoskoro sa objavili hviezdy, jedna po druhej.
-Priatelia sedeli blízko seba a počúvali tichú hudbu.
+„Mám presne to, čo potrebujete,“ povedal Bruno.
+Otvoril malý vrecúšok s mäkkým, žiarivým machom.
+Do každého pohára dali štipku machu.
+Poháre sa pomaly rozžiarili.
+Bruno niesol poháre svojimi silnými labkami.
+Poukladali ich do dlhého radu až na lúku.
+Späť pri kmeni cestička z pohárov v šere žiarila.
+Svetlušky pozerali s veľkými očami.
+„Je to také krásne,“ zašepkala najmenšia svetluška.
+„Myslím, že to už skúsim.“
+Zhlboka sa nadýchla a trochu zažiarila.
+Potom zažiarila ďalšia svetluška, a ďalšia.
+Čoskoro bol celý kmeň plný drobných zlatých svetielok.
+Fiona zatlieskala svojimi malými zelenými ručičkami.
+Svetlušky vyleteli von ako žiariaci oblak.
+Tancovali nad lúkou a nad pohármi.
+Zoe zamávala papierovým lampiónom a Milo sa točil dokola.
+Pip si k hudbe pospevoval.
+„Ďakujem, priatelia,“ povedala najmenšia svetluška.
+„Pomohli ste mi nájsť moje svetlo.“
+Podelili sa o medové koláčiky pod žiariacou oblohou.
+Bola to najkrajšia Noc lampiónov.
+Lúka sa trblietala ako more hviezd.
+Všetci sedeli spolu a pozerali na svetielka.
+„Niekedy len potrebujeme priateľa po boku,“ povedala Zoe.
+„Vtedy môže žiariť aj to najmenšie svetlo.“
+Svetlušky pomaly plávali nočným vzduchom.
+Priatelia zazívali a pritúlili sa k sebe.
 Dobrú noc, Zoe. Dobrú noc, Milo.
 Dobrú noc, Fiona, Pip a Bruno. Spite sladko.""",
-"cs":"""Zoe a Milo a tichý rybník.
-Bylo slunečné letní ráno a Zoe s Milem byli na louce.
-„Pojďme navštívit Fionu u rybníka,“ řekla Zoe.
-Milo natrhal kytici sladkých květin pro svou kamarádku.
-Zoe zabalila košík zralých lesních plodů.
-Poskakovali vysokou trávou a pobrukovali veselou písničku.
-Pip poletoval nad nimi a ukazoval jim cestu.
-Lesní stezka byla chladná a zelená.
-Listím jemně hýbal vánek.
-Přešli přes potůček a počítali barevné kamínky.
-Milo našel hladký modrý kamínek a schoval ho do košíku.
-Na vrcholu kopce se zastavili odpočinout si.
-„Poslouchej,“ řekl Milo. „Něco není v pořádku.“
-Odtud obvykle slyšeli zpívat žáby.
-Ale dnes bylo všude zvláštní ticho.
-Pospíšili si dolů k rybníku.
-Srdce jim bila trochu rychleji.
-U rybníka seděla Fiona sama na leknínovém listu.
-Vypadala malá a trochu smutná.
-„Fiono, co se stalo?“ zeptala se Zoe.
-„Rybník ztratil hlas,“ zašeptala Fiona.
-„Voda přestala téct a moje žabí kamarádky odešly.
-Teď už nemám s kým zpívat.“
-Milo hleděl na klidnou zelenou vodu.
-„Odkud se do rybníka bere voda?“ zeptal se.
-„Z potoka v lese,“ řekla Fiona.
-„Tak se pojďme podívat!“ řekla Zoe.
-Fiona poskakovala před nimi a Pip letěl nad stromy.
-Šli proti proudu potoka po mechem porostlém břehu.
-Potok byl stále menší, až byl skoro suchý.
-„Určitě něco brání vodě,“ řekl Milo.
-Tu to uviděli: přes vodu ležela obrovská spadlá větev.
-Bylo na ní nahrnuté listí a bláto.
-Zoe tlačila, Milo tlačil a tlačila i Fiona.
-Ale větev se ani nehnula.
-„Potřebujeme pomoc,“ řekl Milo.
-„Pipe, dokážeš přivolat Bruna?“
-Pip odlétl jako malý modrý šíp.
+"cs":"""Zoe a Milo a světlušky s lampiony.
+Byl teplý večer a Zoe s Milem se chystali na Noc lampionů.
+„Každý rok světlušky rozsvítí celou louku,“ řekla Zoe.
+Milo nesl košík medových koláčků.
+Zoe uvázala stuhu na svůj malý papírový lampion.
+Došli na kraj louky a čekali na první záři.
+Pip seděl Zoe na rameni a tiše si broukal.
+Slunce zapadlo, ale neobjevila se žádná světýlka.
+V trávě nezablikala jediná světluška.
+„To je zvláštní,“ řekl Milo.
+„Nikdy nemeškají.“
+Vyšli na kopec, aby si prohlédli louku.
+Všechno bylo tmavé a tiché.
+„Možná potřebují naši pomoc,“ řekla Zoe.
+„Pojďme je najít.“
+Šli po drobné stopě třpytivého prachu trávou.
+Vedla je až ke starému rybníku.
+U rybníka seděla Fiona vedle velkého dutého kmene.
+„Pšt,“ zašeptala. „Poslouchejte.“
+„Světlušky se schovaly uvnitř,“ řekla Fiona.
+„Včerejší hlasitý hrom je vyděsil.“
+Z kmene se ozývaly drobné hlásky.
+„Bojíme se svítit,“ řekly.
+Zoe si klekla k dutému kmeni.
+„Je v pořádku bát se,“ řekla jemně.
+Milo se usmál. „Zůstaneme tady s vámi.
+Nemusíte být odvážné samy.“
+Světlušky jedna po druhé vykoukly ven.
+„Ale louka je tak velká a tmavá,“ řekla ta nejmenší.
+„Udělejme cestičku z lampionů,“ řekla Zoe.
+„Pak budete moci jít za světlem.“
+Nasbírali malé sklenice a lesklé kamínky.
+Milo vyleštil každou sklenici, až se leskla.
+Ale sklenice byly uvnitř pořád tmavé.
+„Potřebujeme něco, co je rozzáří,“ řekl Milo.
+Zoe se na chvíli zamyslela.
+„Pipe, přiveď Bruna! Má zářivý mech!“
+Pip odletěl jako malý modrý šíp.
 A brzy se vrátil s bobrem Brunem.
-„Nechte to na mně,“ řekl Bruno.
-Silnými zuby překousl větev na dvě části.
-Prásk! Velká větev se rozlomila.
-Společně odtlačili kusy stranou.
-Šum! Voda se rozběhla potokem, bublala a stříkala.
-„Teče to zase!“ jásala Fiona.
-Přiběhli k rybníku právě, když se plnil.
-Voda se třpytila na slunci.
-Fiona skočila do chladné, čisté vody.
-„Kvak!“ zazpívala, co nejhlasitěji uměla.
-Jedna po druhé se vracely její žabí kamarádky.
-Kvak, kvak, kvak! Celý rybník se rozezpíval.
-Zoe tleskala a Milo tančil v radostném kruhu.
-I Pip se přidal veselým pískáním.
-Bruno plácal ocasem do vody, bum, bum, bum.
-Byla to nejkrásnější písnička, jakou rybník kdy slyšel.
-„Děkuji vám, přátelé,“ řekla Fiona.
-„Vrátili jste rybníku jeho hlas.“
-Zoe rozprostřela deku a snědli lesní plody i květiny.
-A rybník jim zpíval celé odpoledne.
-Když slunce začalo zapadat, obloha zbarvila do oranžova a růžova.
-Žáby zpívaly tichou ukolébavku.
-„Každý hlas je důležitý,“ řekl Milo.
-„A s přáteli zní každá písnička krásněji.“
-Brzy se objevily hvězdy, jedna po druhé.
-Přátelé seděli blízko sebe a poslouchali tichou hudbu.
+„Mám přesně to, co potřebujete,“ řekl Bruno.
+Otevřel malý váček s měkkým, zářivým mechem.
+Do každé sklenice dali špetku mechu.
+Sklenice se pomalu rozzářily.
+Bruno nesl sklenice svými silnými packami.
+Seřadili je do dlouhé řady až na louku.
+Zpátky u kmene cestička ze sklenic v šeru zářila.
+Světlušky se dívaly velkýma očima.
+„Je to tak krásné,“ zašeptala nejmenší světluška.
+„Myslím, že to už zkusím.“
+Zhluboka se nadechla a trochu zazářila.
+Pak zazářila další světluška, a další.
+Brzy byl celý kmen plný drobných zlatých světýlek.
+Fiona zatleskala svýma malýma zelenýma ručkama.
+Světlušky vyletěly ven jako zářivý oblak.
+Tančily nad loukou a nad sklenicemi.
+Zoe zamávala papírovým lampionem a Milo se točil dokola.
+Pip si k hudbě pískal.
+„Děkuji, přátelé,“ řekla nejmenší světluška.
+„Pomohli jste mi najít moje světlo.“
+Rozdělili se o medové koláčky pod zářící oblohou.
+Byla to nejkrásnější Noc lampionů.
+Louka se třpytila jako moře hvězd.
+Všichni seděli spolu a dívali se na světýlka.
+„Někdy prostě potřebujeme přítele po boku,“ řekla Zoe.
+„Pak může zářit i to nejmenší světlo.“
+Světlušky pomalu plynuly nočním vzduchem.
+Přátelé zívali a přitulili se k sobě.
 Dobrou noc, Zoe. Dobrou noc, Milo.
 Dobrou noc, Fiono, Pipe a Bruno. Spěte sladce.""",
-"de":"""Zoe und Milo und der stille Teich.
-Es war ein sonniger Sommermorgen, und Zoe und Milo waren auf der Wiese.
-„Lass uns Fiona am Teich besuchen“, sagte Zoe.
-Milo pflückte einen Strauß süßer Blumen für ihre Freundin.
-Zoe packte einen Korb mit reifen Beeren.
-Sie hüpften durch das hohe Gras und summten ein fröhliches Lied.
-Pip flatterte über ihnen und zeigte ihnen den Weg.
-Der Waldweg war kühl und grün.
-Ein sanfter Wind bewegte die Blätter.
-Sie überquerten einen kleinen Bach und zählten die bunten Steine.
-Milo fand einen glatten blauen Stein und steckte ihn in den Korb.
-Oben auf dem Hügel hielten sie an, um sich auszuruhen.
-„Hör mal“, sagte Milo. „Irgendetwas stimmt nicht.“
-Normalerweise hörten sie von hier aus die Frösche singen.
-Aber heute war alles seltsam still.
-Sie eilten hinunter zum Teich.
-Ihre Herzen schlugen ein wenig schneller.
-Am Teich saß Fiona allein auf einem Seerosenblatt.
-Sie sah klein und ein bisschen traurig aus.
-„Fiona, was ist los?“, fragte Zoe.
-„Der Teich hat seine Stimme verloren“, flüsterte Fiona.
-„Das Wasser fließt nicht mehr, und meine Froschfreunde sind weggezogen.
-Jetzt habe ich niemanden mehr zum Singen.“
-Milo betrachtete das stille, grüne Wasser.
-„Woher bekommt der Teich sein Wasser?“, fragte er.
-„Vom Bach im Wald“, sagte Fiona.
-„Dann lass uns nachsehen!“, sagte Zoe.
-Fiona hüpfte voraus, und Pip flog über den Bäumen.
-Sie folgten dem Bach aufwärts, am moosigen Ufer entlang.
-Der Bach wurde immer kleiner, bis er fast trocken war.
-„Da muss etwas im Weg sein“, sagte Milo.
-Dann sahen sie es: Ein riesiger umgefallener Ast lag quer im Wasser.
-Laub und Schlamm hatten sich davor aufgetürmt.
-Zoe schob, Milo schob, und Fiona schob auch.
-Aber der Ast bewegte sich kein bisschen.
-„Wir brauchen Hilfe“, sagte Milo.
-„Pip, kannst du Bruno holen?“
-Pip sauste davon wie ein kleiner blauer Pfeil.
-Und bald kam er mit dem Biber Bruno zurück.
-„Überlasst das mir“, sagte Bruno.
-Mit seinen starken Zähnen nagte er den Ast entzwei.
-Krach! Der große Ast brach auseinander.
-Gemeinsam schoben sie die Stücke zur Seite.
-Wusch! Das Wasser strömte den Bach hinunter, blubberte und spritzte.
-„Es fließt wieder!“, jubelte Fiona.
-Sie eilten zurück zum Teich, gerade rechtzeitig, um zu sehen, wie er sich füllte.
-Das Wasser glitzerte in der Sonne.
-Fiona sprang in das kühle, klare Wasser.
-„Quak!“, sang sie, so laut sie konnte.
-Eine nach der anderen kamen ihre Froschfreunde zurückgehüpft.
-Quak, quak, quak! Der ganze Teich begann zu singen.
-Zoe klatschte, und Milo tanzte im fröhlichen Kreis.
-Sogar Pip stimmte mit einem munteren Pfeifen ein.
-Bruno klatschte mit dem Schwanz aufs Wasser, bum, bum, bum.
-Es war das schönste Lied, das der Teich je gehört hatte.
-„Danke, meine Freunde“, sagte Fiona.
-„Ihr habt dem Teich seine Stimme zurückgegeben.“
-Zoe breitete die Decke aus, und sie teilten die Beeren und Blumen.
-Und der Teich sang für sie den ganzen Nachmittag.
-Als die Sonne unterging, färbte sich der Himmel orange und rosa.
-Die Frösche sangen ein leises Schlaflied.
-„Jede Stimme zählt“, sagte Milo.
-„Und mit Freunden klingt jedes Lied schöner.“
-Bald kamen die Sterne heraus, einer nach dem anderen.
-Die Freunde saßen dicht beieinander und lauschten der leisen Musik.
+"de":"""Zoe und Milo und die Glühwürmchen-Laternen.
+Es war ein warmer Abend, und Zoe und Milo bereiteten sich auf die Laternennacht vor.
+„Jedes Jahr erleuchten die Glühwürmchen die ganze Wiese“, sagte Zoe.
+Milo trug einen Korb mit Honigkuchen.
+Zoe band ein Band an ihre kleine Papierlaterne.
+Sie gingen zum Rand der Wiese und warteten auf das erste Leuchten.
+Pip saß auf Zoes Schulter und summte leise.
+Die Sonne ging unter, aber es erschienen keine Lichter.
+Kein einziges Glühwürmchen funkelte im Gras.
+„Das ist merkwürdig“, sagte Milo.
+„Sie kommen nie zu spät.“
+Sie stiegen auf den Hügel, um über die Wiese zu schauen.
+Alles war dunkel und still.
+„Vielleicht brauchen sie unsere Hilfe“, sagte Zoe.
+„Lasst uns sie suchen.“
+Sie folgten einer winzigen Spur aus glitzerndem Staub durchs Gras.
+Sie führte bis zum alten Teich.
+Am Teich saß Fiona neben einem großen hohlen Baumstamm.
+„Psst“, flüsterte sie. „Hört zu.“
+„Die Glühwürmchen verstecken sich da drin“, sagte Fiona.
+„Der laute Donner gestern Nacht hat sie erschreckt.“
+Aus dem Stamm kamen winzige Stimmen.
+„Wir haben zu viel Angst zu leuchten“, sagten sie.
+Zoe kniete sich neben den Stamm.
+„Es ist in Ordnung, Angst zu haben“, sagte sie sanft.
+Milo lächelte. „Wir bleiben hier bei euch.
+Ihr müsst nicht ganz allein mutig sein.“
+Die Glühwürmchen schauten eins nach dem anderen heraus.
+„Aber die Wiese ist so groß und so dunkel“, sagte das kleinste.
+„Lasst uns einen Laternenweg machen“, sagte Zoe.
+„Dann könnt ihr dem Licht folgen.“
+Sie sammelten kleine Gläser und glänzende Steine.
+Milo polierte jedes Glas, bis es glänzte.
+Aber die Gläser blieben innen dunkel.
+„Wir brauchen etwas, das sie zum Leuchten bringt“, sagte Milo.
+Zoe überlegte einen Moment.
+„Pip, holst du Bruno? Er hat das leuchtende Moos!“
+Pip sauste los wie ein kleiner blauer Pfeil.
+Und bald kam er mit Bruno, dem Biber, zurück.
+„Ich habe genau das, was ihr braucht“, sagte Bruno.
+Er öffnete einen kleinen Beutel mit weichem, leuchtendem Moos.
+Sie gaben eine Prise Moos in jedes Glas.
+Langsam begannen die Gläser zu leuchten.
+Bruno trug die Gläser mit seinen starken Pfoten.
+Sie stellten sie in einer langen Reihe bis zur Wiese auf.
+Zurück am Stamm schimmerte der Weg aus Gläsern in der Dämmerung.
+Die Glühwürmchen schauten mit großen Augen zu.
+„Es ist so schön“, flüsterte das kleinste Glühwürmchen.
+„Ich glaube, jetzt kann ich es versuchen.“
+Sie holte tief Luft und leuchtete, nur ein bisschen.
+Dann leuchtete ein weiteres Glühwürmchen, und noch eins.
+Bald war der ganze Stamm voller winziger goldener Lichter.
+Fiona klatschte in ihre kleinen grünen Hände.
+Die Glühwürmchen flogen als leuchtende Wolke heraus.
+Sie tanzten über der Wiese und über den Gläsern.
+Zoe schwenkte ihre Papierlaterne, und Milo drehte sich im Kreis.
+Pip pfiff zur Musik mit.
+„Danke, Freunde“, sagte das kleinste Glühwürmchen.
+„Ihr habt mir geholfen, mein Licht zu finden.“
+Sie teilten sich die Honigkuchen unter dem leuchtenden Himmel.
+Es war die schönste Laternennacht aller Zeiten.
+Die Wiese schimmerte wie ein Meer aus Sternen.
+Alle saßen zusammen und sahen den Lichtern zu.
+„Manchmal brauchen wir einfach einen Freund an unserer Seite“, sagte Zoe.
+„Dann kann auch das kleinste Licht leuchten.“
+Die Glühwürmchen schwebten langsam durch die Nacht.
+Die Freunde gähnten und kuschelten sich aneinander.
 Gute Nacht, Zoe. Gute Nacht, Milo.
 Gute Nacht, Fiona, Pip und Bruno. Schlaft gut.""",
-"es":"""Zoe y Milo y el estanque silencioso.
-Era una soleada mañana de verano y Zoe y Milo estaban en el prado.
-«Vamos a visitar a Fiona al estanque», dijo Zoe.
-Milo recogió un ramo de flores dulces para su amiga.
-Zoe preparó una cesta de bayas maduras.
-Saltaron por la hierba alta, tarareando una canción alegre.
-Pip revoloteaba sobre ellos, mostrándoles el camino.
-El sendero del bosque era fresco y verde.
-Una brisa suave movía las hojas.
-Cruzaron un pequeño arroyo y contaron las piedras de colores.
-Milo encontró una piedra azul y lisa y la guardó en la cesta.
-En lo alto de la colina se detuvieron a descansar.
-«Escucha», dijo Milo. «Algo no va bien.»
-Normalmente desde aquí se oía cantar a las ranas.
-Pero hoy todo estaba extrañamente silencioso.
-Bajaron deprisa hacia el estanque.
-Sus corazones latían un poco más rápido.
-En el estanque, Fiona estaba sola sobre un nenúfar.
-Se veía pequeña y un poco triste.
-«Fiona, ¿qué pasa?», preguntó Zoe.
-«El estanque ha perdido su voz», susurró Fiona.
-«El agua dejó de correr y mis amigas ranas se marcharon.
-Ahora no queda nadie con quien cantar.»
-Milo miró el agua verde y quieta.
-«¿De dónde viene el agua del estanque?», preguntó.
-«Del arroyo del bosque», dijo Fiona.
-«¡Pues vamos a comprobarlo!», dijo Zoe.
-Fiona saltó delante y Pip voló sobre los árboles.
-Siguieron el arroyo hacia arriba, por la orilla cubierta de musgo.
-El arroyo se hacía cada vez más pequeño, hasta quedar casi seco.
-«Debe de haber algo que lo bloquea», dijo Milo.
-Entonces lo vieron: una enorme rama caída cruzaba el agua.
-Hojas y barro se amontonaban contra ella.
-Zoe empujó, Milo empujó y Fiona también empujó.
-Pero la rama no se movió nada.
-«Necesitamos ayuda», dijo Milo.
-«Pip, ¿puedes ir a buscar a Bruno?»
-Pip se marchó veloz como una pequeña flecha azul.
+"es":"""Zoe y Milo y las luciérnagas con farolillos.
+Era una tarde cálida, y Zoe y Milo se preparaban para la Noche de los Farolillos.
+«Cada año las luciérnagas iluminan todo el prado», dijo Zoe.
+Milo llevaba una cesta de pastelitos de miel.
+Zoe ató un lazo a su pequeño farolillo de papel.
+Caminaron hasta el borde del prado para esperar el primer brillo.
+Pip se posó en el hombro de Zoe, tarareando suavemente.
+El sol se puso, pero no apareció ninguna luz.
+Ni una sola luciérnaga brillaba en la hierba.
+«Qué raro», dijo Milo.
+«Nunca llegan tarde.»
+Subieron a la colina para mirar el prado.
+Todo estaba oscuro y en silencio.
+«Quizá necesiten nuestra ayuda», dijo Zoe.
+«Vamos a buscarlas.»
+Siguieron un pequeño rastro de polvo brillante por la hierba.
+Los llevó hasta el viejo estanque.
+En el estanque, Fiona estaba sentada junto a un gran tronco hueco.
+«Chis», susurró. «Escuchad.»
+«Las luciérnagas se esconden dentro», dijo Fiona.
+«El fuerte trueno de anoche las asustó.»
+Del tronco salían vocecitas diminutas.
+«Tenemos demasiado miedo para brillar», dijeron.
+Zoe se arrodilló junto al tronco.
+«Está bien tener miedo», dijo con dulzura.
+Milo sonrió. «Nos quedaremos aquí con vosotras.
+No tenéis que ser valientes solas.»
+Las luciérnagas asomaron, una a una.
+«Pero el prado es tan grande y tan oscuro», dijo la más pequeña.
+«Hagamos un camino de farolillos», dijo Zoe.
+«Así podréis seguir la luz.»
+Juntaron frasquitos y piedras brillantes.
+Milo pulió cada frasco hasta que relució.
+Pero los frascos seguían oscuros por dentro.
+«Necesitamos algo que los haga brillar», dijo Milo.
+Zoe pensó un momento.
+«Pip, ¿puedes traer a Bruno? ¡Él guarda el musgo luminoso!»
+Pip salió volando como una pequeña flecha azul.
 Y al poco tiempo volvió con Bruno el castor.
-«Dejádmelo a mí», dijo Bruno.
-Con sus fuertes dientes, partió la rama en dos.
-¡Crac! La gran rama se rompió.
-Juntos empujaron los trozos hacia un lado.
-¡Fuuuss! El agua bajó por el arroyo, burbujeando y salpicando.
-«¡Vuelve a correr!», exclamó Fiona.
-Volvieron corriendo al estanque justo a tiempo para verlo llenarse.
-El agua brillaba bajo el sol.
-Fiona saltó al agua fresca y limpia.
-«¡Cuac!», cantó, tan fuerte como pudo.
-Una a una, sus amigas ranas volvieron saltando.
-¡Cuac, cuac, cuac! Todo el estanque empezó a cantar.
-Zoe aplaudió y Milo bailó en un círculo feliz.
-Incluso Pip se unió con un alegre silbido.
-Bruno golpeó el agua con la cola, bum, bum, bum.
-Fue la mejor canción que el estanque había oído jamás.
-«Gracias, amigos míos», dijo Fiona.
-«Le habéis devuelto la voz al estanque.»
-Zoe extendió la manta y compartieron las bayas y las flores.
-Y el estanque cantó para ellos toda la tarde.
-Cuando el sol empezó a ponerse, el cielo se volvió naranja y rosa.
-Las ranas cantaron una suave nana.
-«Cada voz importa», dijo Milo.
-«Y con amigos, toda canción suena más dulce.»
-Pronto salieron las estrellas, una a una.
-Los amigos se sentaron juntos y escucharon la música tranquila.
+«Tengo justo lo que necesitáis», dijo Bruno.
+Abrió una pequeña bolsa de musgo suave y brillante.
+Pusieron una pizca de musgo en cada frasco.
+Poco a poco, los frascos empezaron a brillar.
+Bruno llevó los frascos con sus fuertes patas.
+Los colocaron en una larga fila hasta el prado.
+De vuelta junto al tronco, el camino de frascos brillaba en el crepúsculo.
+Las luciérnagas miraban con los ojos muy abiertos.
+«Qué bonito es», susurró la luciérnaga más pequeña.
+«Creo que ahora puedo intentarlo.»
+Respiró hondo y brilló, solo un poquito.
+Luego brilló otra luciérnaga, y otra más.
+Pronto todo el tronco se llenó de lucecitas doradas.
+Fiona aplaudió con sus pequeñas manos verdes.
+Las luciérnagas salieron volando como una nube brillante.
+Bailaron sobre el prado y sobre los frascos.
+Zoe agitó su farolillo de papel y Milo giró en círculos.
+Pip silbó al ritmo de la música.
+«Gracias, amigos», dijo la luciérnaga más pequeña.
+«Me ayudasteis a encontrar mi luz.»
+Compartieron los pastelitos de miel bajo el cielo resplandeciente.
+Fue la mejor Noche de los Farolillos de todas.
+El prado brillaba como un mar de estrellas.
+Todos se sentaron juntos a mirar las luces.
+«A veces solo necesitamos un amigo a nuestro lado», dijo Zoe.
+«Entonces hasta la luz más pequeña puede brillar.»
+Las luciérnagas flotaban despacio por la noche.
+Los amigos bostezaron y se acurrucaron juntos.
 Buenas noches, Zoe. Buenas noches, Milo.
 Buenas noches, Fiona, Pip y Bruno. Dormid bien."""}
-en=open('en.srt').read().strip().split('\n\n')
+import sys
+en=[l for l in open('lines.txt').read().split('\n') if l]
 for k,v in L.items():
     ls=v.split('\n');assert len(ls)==len(en),(k,len(ls),len(en))
-    out=[]
-    for blk,l in zip(en,ls):
-        p=blk.split('\n');out.append(f"{p[0]}\n{p[1]}\n{l}")
-    open(f'{k}.srt','w').write('\n\n'.join(out)+'\n')
-print('ok')
+print('counts ok')
