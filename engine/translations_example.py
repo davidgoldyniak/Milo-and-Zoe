@@ -1,282 +1,277 @@
-L={
-"sk":"""Zoe a Milo a svetluškové lampióny.
-Bol teplý večer a Zoe s Milom sa chystali na Noc lampiónov.
-„Každý rok svetlušky rozsvietia celú lúku,“ povedala Zoe.
-Milo niesol košík medových koláčikov.
-Zoe uviazala stuhu na svoj malý papierový lampión.
-Došli na okraj lúky a čakali na prvé žiarenie.
-Pip sedel Zoe na pleci a potichu si hmkal.
-Slnko zapadlo, ale nezjavili sa žiadne svetielka.
-V tráve nezablikala ani jedna svetluška.
-„To je čudné,“ povedal Milo.
-„Nikdy nemeškajú.“
-Vyšli na kopec, aby si prezreli lúku.
-Všetko bolo tmavé a tiché.
-„Možno potrebujú našu pomoc,“ povedala Zoe.
-„Poďme ich nájsť.“
-Išli po drobnej stope trblietavého prachu cez trávu.
-Viedla ich až k starému rybníku.
-Pri rybníku sedela Fiona vedľa veľkého dutého kmeňa.
-„Pst,“ zašepkala. „Počúvajte.“
-„Svetlušky sa schovali vnútri,“ povedala Fiona.
-„Včerajší hlasný hrom ich vystrašil.“
-Z kmeňa sa ozývali drobné hlásky.
-„Bojíme sa svietiť,“ povedali.
-Zoe si kľakla k dutému kmeňu.
-„Je v poriadku báť sa,“ povedala jemne.
-Milo sa usmial. „Zostaneme tu s vami.
-Nemusíte byť odvážne sami.“
-Svetlušky jedna po druhej vykukli von.
-„Ale lúka je taká veľká a tmavá,“ povedala najmenšia.
-„Urobme cestičku z lampiónov,“ povedala Zoe.
-„Potom budete môcť ísť za svetlom.“
-Pozbierali malé poháre a lesklé kamienky.
-Milo vyleštil každý pohár, až sa leskol.
-Ale poháre boli vo vnútri stále tmavé.
-„Potrebujeme niečo, čo ich rozžiari,“ povedal Milo.
-Zoe sa na chvíľu zamyslela.
-„Pip, prines Bruna! Má žiarivý mach!“
-Pip odletel ako malý modrý šíp.
-A čoskoro sa vrátil s bobrom Brunom.
-„Mám presne to, čo potrebujete,“ povedal Bruno.
-Otvoril malý vrecúšok s mäkkým, žiarivým machom.
-Do každého pohára dali štipku machu.
-Poháre sa pomaly rozžiarili.
-Bruno niesol poháre svojimi silnými labkami.
-Poukladali ich do dlhého radu až na lúku.
-Späť pri kmeni cestička z pohárov v šere žiarila.
-Svetlušky pozerali s veľkými očami.
-„Je to také krásne,“ zašepkala najmenšia svetluška.
-„Myslím, že to už skúsim.“
-Zhlboka sa nadýchla a trochu zažiarila.
-Potom zažiarila ďalšia svetluška, a ďalšia.
-Čoskoro bol celý kmeň plný drobných zlatých svetielok.
-Fiona zatlieskala svojimi malými zelenými ručičkami.
-Svetlušky vyleteli von ako žiariaci oblak.
-Tancovali nad lúkou a nad pohármi.
-Zoe zamávala papierovým lampiónom a Milo sa točil dokola.
-Pip si k hudbe pospevoval.
-„Ďakujem, priatelia,“ povedala najmenšia svetluška.
-„Pomohli ste mi nájsť moje svetlo.“
-Podelili sa o medové koláčiky pod žiariacou oblohou.
-Bola to najkrajšia Noc lampiónov.
-Lúka sa trblietala ako more hviezd.
-Všetci sedeli spolu a pozerali na svetielka.
-„Niekedy len potrebujeme priateľa po boku,“ povedala Zoe.
-„Vtedy môže žiariť aj to najmenšie svetlo.“
-Svetlušky pomaly plávali nočným vzduchom.
-Priatelia zazívali a pritúlili sa k sebe.
+T={}
+T["sk"]="""Zoe a Milo a uspávanka
+Večer bol teplý a lúka bola veľmi tichá.
+Zoe a Milo kráčali domov spať.
+Zoe bola taká ospalá, že jej chvost ťahal po tráve.
+Pip už driemal na Milovom chrbte.
+Ale Milo vôbec nebol ospalý.
+Oči mal doširoka otvorené a hlava mu pracovala.
+„Nemôžem spať,“ povedal Milo.
+„Noc je príliš tichá.“
+„Príliš tichá?“ spýtala sa Zoe.
+„Ticho býva najkrajšou časťou večera.“
+„Každý malý zvuk ma núti počúvať,“ povedal Milo.
+„A potom začnem rozmýšľať.“
+Sadli si na kopec a pozerali na hviezdy.
+Milo si dlho a jemne vzdychol.
+„Nájdime uspávanku,“ povedala Zoe.
+„Niekde na lúke musí nejaká byť.“
+Vybrali sa teda hľadať nežnú pesničku.
+Pip sa zobudil a poskakoval popri nich.
+Čoskoro začuli tichý, bublavý zvuk pri starom rybníku.
+Bola to žabka Fiona, ktorá si potichu hmkala.
+„Fiona, poznáš nejakú uspávanku?“ spýtala sa Zoe.
+„Poznám,“ povedala Fiona. „Hmkám ju vlnkám.“
+Začala hmkať, hlboko a pomaly.
+Kva, kva, kva, ako drobné bubienky.
+Milo počúval s polozavretými očami.
+„Je krásna,“ povedal. „Ale ja som stále úplne hore.“
+„Spýtajme sa ostatných,“ povedala Zoe.
+„Možno niekto pozná inú pesničku.“
+Po špičkách kráčali po ceste pod stromami.
+Lístie nad nimi potichu šepkalo.
+„Pst, počúvaj,“ povedal Milo.
+„Aj vietor spieva.“
+Zastavili sa a počúvali vánok.
+Znelo to ako dlhé, nežné pšš.
+„To je pekný zvuk,“ povedal Milo.
+„Ale potrebujem ešte niečo.“
+„Čo potrebuješ?“ spýtal sa Pip.
+Milo dlho rozmýšľal.
+Pri ceste na nich ospalá sova zažmurkala z konára.
+„Hu,“ povedala potichu. „Dobrú noc, pútnici.“
+Zoe premýšľala o všetkých zvukoch, ktoré počuli.
+Každý bol milý, ale každý bol sám.
+„Potrebujem pesničku, v ktorej sú moji priatelia,“ povedal Milo.
+„Vtedy sa nebudem v tichu cítiť taký sám.“
+Zoe sa usmiala a stisla mu labku.
+„Tak si urobíme vlastnú uspávanku.“
+Zoe zahmkala pomalú, driemotnú melódiu.
+Pip pridal drobné, trblietavé pískanie.
+Z druhého konca lúky sa pridalo Fionino kvákanie.
+A ďaleko Bruno klepkal chvostom ako jemný bubon.
+Každý priateľ pridal do piesne svoj zvuk.
+Čoskoro spievala spolu celá noc.
+Milo zavrel oči a počúval.
+Už sa necítil sám.
+„Už nie je príliš ticho,“ zašepkal.
+„Je plné priateľov.“
+Jeho dych sa spomalil a upokojil.
+Nosík sa mu zachvel a potom sa zastavil.
+Zoe ho opatrne prikryla listovou perinou.
+Pip sa schúlil vedľa Mila.
+Fiona zakvákala posledné drobné dobrú noc.
+Bruno zamával chvostom z cesty.
+Hviezdy blikali v rytme piesne.
+Celá lúka bola mäkká a pokojná.
+Zoe zašepkala: „Sladké sny, Milo.
+Aj ticho je dnes večer priateľ.“
 Dobrú noc, Zoe. Dobrú noc, Milo.
-Dobrú noc, Fiona, Pip a Bruno. Spite sladko.""",
-"cs":"""Zoe a Milo a světlušky s lampiony.
-Byl teplý večer a Zoe s Milem se chystali na Noc lampionů.
-„Každý rok světlušky rozsvítí celou louku,“ řekla Zoe.
-Milo nesl košík medových koláčků.
-Zoe uvázala stuhu na svůj malý papírový lampion.
-Došli na kraj louky a čekali na první záři.
-Pip seděl Zoe na rameni a tiše si broukal.
-Slunce zapadlo, ale neobjevila se žádná světýlka.
-V trávě nezablikala jediná světluška.
-„To je zvláštní,“ řekl Milo.
-„Nikdy nemeškají.“
-Vyšli na kopec, aby si prohlédli louku.
-Všechno bylo tmavé a tiché.
-„Možná potřebují naši pomoc,“ řekla Zoe.
-„Pojďme je najít.“
-Šli po drobné stopě třpytivého prachu trávou.
-Vedla je až ke starému rybníku.
-U rybníka seděla Fiona vedle velkého dutého kmene.
-„Pšt,“ zašeptala. „Poslouchejte.“
-„Světlušky se schovaly uvnitř,“ řekla Fiona.
-„Včerejší hlasitý hrom je vyděsil.“
-Z kmene se ozývaly drobné hlásky.
-„Bojíme se svítit,“ řekly.
-Zoe si klekla k dutému kmeni.
-„Je v pořádku bát se,“ řekla jemně.
-Milo se usmál. „Zůstaneme tady s vámi.
-Nemusíte být odvážné samy.“
-Světlušky jedna po druhé vykoukly ven.
-„Ale louka je tak velká a tmavá,“ řekla ta nejmenší.
-„Udělejme cestičku z lampionů,“ řekla Zoe.
-„Pak budete moci jít za světlem.“
-Nasbírali malé sklenice a lesklé kamínky.
-Milo vyleštil každou sklenici, až se leskla.
-Ale sklenice byly uvnitř pořád tmavé.
-„Potřebujeme něco, co je rozzáří,“ řekl Milo.
-Zoe se na chvíli zamyslela.
-„Pipe, přiveď Bruna! Má zářivý mech!“
-Pip odletěl jako malý modrý šíp.
-A brzy se vrátil s bobrem Brunem.
-„Mám přesně to, co potřebujete,“ řekl Bruno.
-Otevřel malý váček s měkkým, zářivým mechem.
-Do každé sklenice dali špetku mechu.
-Sklenice se pomalu rozzářily.
-Bruno nesl sklenice svými silnými packami.
-Seřadili je do dlouhé řady až na louku.
-Zpátky u kmene cestička ze sklenic v šeru zářila.
-Světlušky se dívaly velkýma očima.
-„Je to tak krásné,“ zašeptala nejmenší světluška.
-„Myslím, že to už zkusím.“
-Zhluboka se nadechla a trochu zazářila.
-Pak zazářila další světluška, a další.
-Brzy byl celý kmen plný drobných zlatých světýlek.
-Fiona zatleskala svýma malýma zelenýma ručkama.
-Světlušky vyletěly ven jako zářivý oblak.
-Tančily nad loukou a nad sklenicemi.
-Zoe zamávala papírovým lampionem a Milo se točil dokola.
-Pip si k hudbě pískal.
-„Děkuji, přátelé,“ řekla nejmenší světluška.
-„Pomohli jste mi najít moje světlo.“
-Rozdělili se o medové koláčky pod zářící oblohou.
-Byla to nejkrásnější Noc lampionů.
-Louka se třpytila jako moře hvězd.
-Všichni seděli spolu a dívali se na světýlka.
-„Někdy prostě potřebujeme přítele po boku,“ řekla Zoe.
-„Pak může zářit i to nejmenší světlo.“
-Světlušky pomalu plynuly nočním vzduchem.
-Přátelé zívali a přitulili se k sobě.
+Dobrú noc, Pip, Fiona a Bruno. Spite dobre."""
+T["cs"]="""Zoe a Milo a ukolébavka
+Večer byl teplý a louka byla velmi tichá.
+Zoe a Milo šli domů spát.
+Zoe byla tak ospalá, že jí ocas vlekl po trávě.
+Pip už podřimoval na Milově zádech.
+Ale Milo vůbec ospalý nebyl.
+Oči měl dokořán a hlava mu pracovala.
+„Nemůžu spát,“ řekl Milo.
+„Noc je příliš tichá.“
+„Příliš tichá?“ zeptala se Zoe.
+„Ticho bývá nejhezčí částí večera.“
+„Každý malý zvuk mě nutí poslouchat,“ řekl Milo.
+„A pak začnu přemýšlet.“
+Posadili se na kopec a dívali se na hvězdy.
+Milo dlouze a jemně vzdychl.
+„Najděme ukolébavku,“ řekla Zoe.
+„Někde na louce nějaká být musí.“
+Vydali se tedy hledat něžnou písničku.
+Pip se probudil a poskakoval vedle nich.
+Brzy uslyšeli tichý, bublavý zvuk u starého rybníka.
+Byla to žabka Fiona, která si tiše bzučela.
+„Fiono, znáš nějakou ukolébavku?“ zeptala se Zoe.
+„Znám,“ řekla Fiona. „Bzučím ji vlnkám.“
+Začala bzučet, hluboce a pomalu.
+Kva, kva, kva, jako drobné bubínky.
+Milo poslouchal s přivřenýma očima.
+„Je krásná,“ řekl. „Ale já jsem pořád úplně vzhůru.“
+„Zeptejme se ostatních,“ řekla Zoe.
+„Možná zná někdo jinou písničku.“
+Po špičkách šli po cestě pod stromy.
+Listí nad nimi tiše šeptalo.
+„Pšt, poslouchej,“ řekl Milo.
+„I vítr zpívá.“
+Zastavili se a poslouchali vánek.
+Znělo to jako dlouhé, jemné pšš.
+„To je hezký zvuk,“ řekl Milo.
+„Ale potřebuju ještě něco.“
+„Co potřebuješ?“ zeptal se Pip.
+Milo dlouho přemýšlel.
+U cesty na ně ospalá sova zamrkala z větve.
+„Hú,“ řekla tiše. „Dobrou noc, poutníci.“
+Zoe přemýšlela o všech zvucích, které slyšeli.
+Každý byl milý, ale každý byl sám.
+„Potřebuju písničku, ve které jsou moji přátelé,“ řekl Milo.
+„Pak se v tichu nebudu cítit tak sám.“
+Zoe se usmála a stiskla mu packu.
+„Tak si uděláme vlastní ukolébavku.“
+Zoe zabzučela pomalou, ospalou melodii.
+Pip přidal drobné, třpytivé pískání.
+Z druhého konce louky se přidalo Fioničino kvákání.
+A daleko Bruno klepal ocasem jako jemný buben.
+Každý přítel přidal do písně svůj zvuk.
+Brzy zpívala společně celá noc.
+Milo zavřel oči a poslouchal.
+Už se necítil sám.
+„Už není příliš ticho,“ zašeptal.
+„Je plné přátel.“
+Jeho dech se zpomalil a uklidnil.
+Nosík se mu zachvěl a pak se zastavil.
+Zoe ho opatrně přikryla listovou dekou.
+Pip se schoulil vedle Mila.
+Fiona zakvákala poslední drobné dobrou noc.
+Bruno zamával ocasem z cesty.
+Hvězdy blikaly v rytmu písně.
+Celá louka byla měkká a klidná.
+Zoe zašeptala: „Sladké sny, Milo.
+I ticho je dnes večer přítel.“
 Dobrou noc, Zoe. Dobrou noc, Milo.
-Dobrou noc, Fiono, Pipe a Bruno. Spěte sladce.""",
-"de":"""Zoe und Milo und die Glühwürmchen-Laternen.
-Es war ein warmer Abend, und Zoe und Milo bereiteten sich auf die Laternennacht vor.
-„Jedes Jahr erleuchten die Glühwürmchen die ganze Wiese“, sagte Zoe.
-Milo trug einen Korb mit Honigkuchen.
-Zoe band ein Band an ihre kleine Papierlaterne.
-Sie gingen zum Rand der Wiese und warteten auf das erste Leuchten.
-Pip saß auf Zoes Schulter und summte leise.
-Die Sonne ging unter, aber es erschienen keine Lichter.
-Kein einziges Glühwürmchen funkelte im Gras.
-„Das ist merkwürdig“, sagte Milo.
-„Sie kommen nie zu spät.“
-Sie stiegen auf den Hügel, um über die Wiese zu schauen.
-Alles war dunkel und still.
-„Vielleicht brauchen sie unsere Hilfe“, sagte Zoe.
-„Lasst uns sie suchen.“
-Sie folgten einer winzigen Spur aus glitzerndem Staub durchs Gras.
-Sie führte bis zum alten Teich.
-Am Teich saß Fiona neben einem großen hohlen Baumstamm.
-„Psst“, flüsterte sie. „Hört zu.“
-„Die Glühwürmchen verstecken sich da drin“, sagte Fiona.
-„Der laute Donner gestern Nacht hat sie erschreckt.“
-Aus dem Stamm kamen winzige Stimmen.
-„Wir haben zu viel Angst zu leuchten“, sagten sie.
-Zoe kniete sich neben den Stamm.
-„Es ist in Ordnung, Angst zu haben“, sagte sie sanft.
-Milo lächelte. „Wir bleiben hier bei euch.
-Ihr müsst nicht ganz allein mutig sein.“
-Die Glühwürmchen schauten eins nach dem anderen heraus.
-„Aber die Wiese ist so groß und so dunkel“, sagte das kleinste.
-„Lasst uns einen Laternenweg machen“, sagte Zoe.
-„Dann könnt ihr dem Licht folgen.“
-Sie sammelten kleine Gläser und glänzende Steine.
-Milo polierte jedes Glas, bis es glänzte.
-Aber die Gläser blieben innen dunkel.
-„Wir brauchen etwas, das sie zum Leuchten bringt“, sagte Milo.
-Zoe überlegte einen Moment.
-„Pip, holst du Bruno? Er hat das leuchtende Moos!“
-Pip sauste los wie ein kleiner blauer Pfeil.
-Und bald kam er mit Bruno, dem Biber, zurück.
-„Ich habe genau das, was ihr braucht“, sagte Bruno.
-Er öffnete einen kleinen Beutel mit weichem, leuchtendem Moos.
-Sie gaben eine Prise Moos in jedes Glas.
-Langsam begannen die Gläser zu leuchten.
-Bruno trug die Gläser mit seinen starken Pfoten.
-Sie stellten sie in einer langen Reihe bis zur Wiese auf.
-Zurück am Stamm schimmerte der Weg aus Gläsern in der Dämmerung.
-Die Glühwürmchen schauten mit großen Augen zu.
-„Es ist so schön“, flüsterte das kleinste Glühwürmchen.
-„Ich glaube, jetzt kann ich es versuchen.“
-Sie holte tief Luft und leuchtete, nur ein bisschen.
-Dann leuchtete ein weiteres Glühwürmchen, und noch eins.
-Bald war der ganze Stamm voller winziger goldener Lichter.
-Fiona klatschte in ihre kleinen grünen Hände.
-Die Glühwürmchen flogen als leuchtende Wolke heraus.
-Sie tanzten über der Wiese und über den Gläsern.
-Zoe schwenkte ihre Papierlaterne, und Milo drehte sich im Kreis.
-Pip pfiff zur Musik mit.
-„Danke, Freunde“, sagte das kleinste Glühwürmchen.
-„Ihr habt mir geholfen, mein Licht zu finden.“
-Sie teilten sich die Honigkuchen unter dem leuchtenden Himmel.
-Es war die schönste Laternennacht aller Zeiten.
-Die Wiese schimmerte wie ein Meer aus Sternen.
-Alle saßen zusammen und sahen den Lichtern zu.
-„Manchmal brauchen wir einfach einen Freund an unserer Seite“, sagte Zoe.
-„Dann kann auch das kleinste Licht leuchten.“
-Die Glühwürmchen schwebten langsam durch die Nacht.
-Die Freunde gähnten und kuschelten sich aneinander.
+Dobrou noc, Pipe, Fiono a Bruno. Spěte dobře."""
+T["de"]="""Zoe und Milo und das Schlaflied
+Der Abend war warm, und die Wiese war ganz still.
+Zoe und Milo gingen heim zum Schlafengehen.
+Zoe war so müde, dass ihr Schwanz im Gras schleifte.
+Pip döste schon auf Milos Rücken.
+Aber Milo war überhaupt nicht müde.
+Seine Augen waren weit offen, und sein Kopf war voller Gedanken.
+„Ich kann nicht schlafen“, sagte Milo.
+„Die Nacht ist zu still.“
+„Zu still?“ fragte Zoe.
+„Die Stille ist doch der schönste Teil des Abends.“
+„Jedes kleine Geräusch lässt mich lauschen“, sagte Milo.
+„Und dann fange ich an zu grübeln.“
+Sie setzten sich auf den Hügel und schauten in die Sterne.
+Milo seufzte lang und leise.
+„Lass uns ein Schlaflied suchen“, sagte Zoe.
+„Irgendwo auf der Wiese muss es eins geben.“
+Also machten sie sich auf die Suche nach einem sanften Lied.
+Pip wachte auf und hüpfte neben ihnen her.
+Bald hörten sie am alten Teich ein leises, blubberndes Geräusch.
+Es war Fiona, der Frosch, die vor sich hin summte.
+„Fiona, kennst du ein Schlaflied?“ fragte Zoe.
+„Ja“, sagte Fiona. „Ich summe es den Wellen vor.“
+Sie begann zu summen, tief und langsam.
+Quak, quak, quak, wie winzige Trommeln.
+Milo lauschte mit halb geschlossenen Augen.
+„Es ist schön“, sagte er. „Aber ich bin immer noch hellwach.“
+„Fragen wir die anderen“, sagte Zoe.
+„Vielleicht hat jemand ein anderes Lied.“
+Auf Zehenspitzen gingen sie den Weg unter den Bäumen entlang.
+Die Blätter flüsterten leise über ihnen.
+„Pst, hör mal“, sagte Milo.
+„Der Wind singt auch.“
+Sie blieben stehen und lauschten der Brise.
+Es klang wie ein langes, sanftes Pscht.
+„Das ist ein schönes Geräusch“, sagte Milo.
+„Aber ich brauche noch etwas.“
+„Was brauchst du?“ fragte Pip.
+Milo dachte lange nach.
+Am Weg blinzelte eine schläfrige Eule zu ihnen herab.
+„Huu“, sagte sie leise. „Gute Nacht, ihr Wanderer.“
+Zoe dachte an all die Geräusche, die sie gehört hatten.
+Jedes war freundlich, aber jedes war allein.
+„Ich brauche ein Lied mit meinen Freunden darin“, sagte Milo.
+„Dann fühle ich mich in der Stille nicht so allein.“
+Zoe lächelte und drückte seine Pfote.
+„Dann machen wir unser eigenes Schlaflied.“
+Zoe summte eine langsame, schläfrige Melodie.
+Pip fügte ein winziges, funkelndes Pfeifen hinzu.
+Von weit über die Wiese stimmte Fionas Quaken mit ein.
+Und weit weg klopfte Bruno mit dem Schwanz wie auf eine sanfte Trommel.
+Jeder Freund fügte dem Lied einen Klang hinzu.
+Bald sang die ganze Nacht zusammen.
+Milo schloss die Augen und lauschte.
+Er fühlte sich nicht mehr allein.
+„Es ist nicht mehr zu still“, flüsterte er.
+„Es ist voller Freunde.“
+Sein Atem wurde langsam und ruhig.
+Seine kleine Nase zuckte, und dann stand sie still.
+Zoe deckte ihn behutsam mit einer Blätterdecke zu.
+Pip kuschelte sich neben Milo.
+Fiona quakte noch ein winziges Gute Nacht.
+Bruno winkte mit dem Schwanz vom Weg aus.
+Die Sterne funkelten im Takt des Liedes.
+Die ganze Wiese war weich und still.
+Zoe flüsterte: „Süße Träume, Milo.
+Heute Nacht ist sogar die Stille ein Freund.“
 Gute Nacht, Zoe. Gute Nacht, Milo.
-Gute Nacht, Fiona, Pip und Bruno. Schlaft gut.""",
-"es":"""Zoe y Milo y las luciérnagas con farolillos.
-Era una tarde cálida, y Zoe y Milo se preparaban para la Noche de los Farolillos.
-«Cada año las luciérnagas iluminan todo el prado», dijo Zoe.
-Milo llevaba una cesta de pastelitos de miel.
-Zoe ató un lazo a su pequeño farolillo de papel.
-Caminaron hasta el borde del prado para esperar el primer brillo.
-Pip se posó en el hombro de Zoe, tarareando suavemente.
-El sol se puso, pero no apareció ninguna luz.
-Ni una sola luciérnaga brillaba en la hierba.
-«Qué raro», dijo Milo.
-«Nunca llegan tarde.»
-Subieron a la colina para mirar el prado.
-Todo estaba oscuro y en silencio.
-«Quizá necesiten nuestra ayuda», dijo Zoe.
-«Vamos a buscarlas.»
-Siguieron un pequeño rastro de polvo brillante por la hierba.
-Los llevó hasta el viejo estanque.
-En el estanque, Fiona estaba sentada junto a un gran tronco hueco.
-«Chis», susurró. «Escuchad.»
-«Las luciérnagas se esconden dentro», dijo Fiona.
-«El fuerte trueno de anoche las asustó.»
-Del tronco salían vocecitas diminutas.
-«Tenemos demasiado miedo para brillar», dijeron.
-Zoe se arrodilló junto al tronco.
-«Está bien tener miedo», dijo con dulzura.
-Milo sonrió. «Nos quedaremos aquí con vosotras.
-No tenéis que ser valientes solas.»
-Las luciérnagas asomaron, una a una.
-«Pero el prado es tan grande y tan oscuro», dijo la más pequeña.
-«Hagamos un camino de farolillos», dijo Zoe.
-«Así podréis seguir la luz.»
-Juntaron frasquitos y piedras brillantes.
-Milo pulió cada frasco hasta que relució.
-Pero los frascos seguían oscuros por dentro.
-«Necesitamos algo que los haga brillar», dijo Milo.
-Zoe pensó un momento.
-«Pip, ¿puedes traer a Bruno? ¡Él guarda el musgo luminoso!»
-Pip salió volando como una pequeña flecha azul.
-Y al poco tiempo volvió con Bruno el castor.
-«Tengo justo lo que necesitáis», dijo Bruno.
-Abrió una pequeña bolsa de musgo suave y brillante.
-Pusieron una pizca de musgo en cada frasco.
-Poco a poco, los frascos empezaron a brillar.
-Bruno llevó los frascos con sus fuertes patas.
-Los colocaron en una larga fila hasta el prado.
-De vuelta junto al tronco, el camino de frascos brillaba en el crepúsculo.
-Las luciérnagas miraban con los ojos muy abiertos.
-«Qué bonito es», susurró la luciérnaga más pequeña.
-«Creo que ahora puedo intentarlo.»
-Respiró hondo y brilló, solo un poquito.
-Luego brilló otra luciérnaga, y otra más.
-Pronto todo el tronco se llenó de lucecitas doradas.
-Fiona aplaudió con sus pequeñas manos verdes.
-Las luciérnagas salieron volando como una nube brillante.
-Bailaron sobre el prado y sobre los frascos.
-Zoe agitó su farolillo de papel y Milo giró en círculos.
-Pip silbó al ritmo de la música.
-«Gracias, amigos», dijo la luciérnaga más pequeña.
-«Me ayudasteis a encontrar mi luz.»
-Compartieron los pastelitos de miel bajo el cielo resplandeciente.
-Fue la mejor Noche de los Farolillos de todas.
-El prado brillaba como un mar de estrellas.
-Todos se sentaron juntos a mirar las luces.
-«A veces solo necesitamos un amigo a nuestro lado», dijo Zoe.
-«Entonces hasta la luz más pequeña puede brillar.»
-Las luciérnagas flotaban despacio por la noche.
-Los amigos bostezaron y se acurrucaron juntos.
+Gute Nacht, Pip, Fiona und Bruno. Schlaft gut."""
+T["es"]="""Zoe y Milo y la canción de cuna
+La tarde era cálida y el prado estaba muy tranquilo.
+Zoe y Milo volvían a casa para irse a dormir.
+Zoe tenía tanto sueño que arrastraba la cola por la hierba.
+Pip ya dormitaba sobre la espalda de Milo.
+Pero Milo no tenía nada de sueño.
+Tenía los ojos muy abiertos y la cabeza llena de pensamientos.
+«No puedo dormir», dijo Milo.
+«La noche es demasiado silenciosa.»
+«¿Demasiado silenciosa?», preguntó Zoe.
+«El silencio suele ser lo mejor de la hora de dormir.»
+«Cada ruidito me hace escuchar», dijo Milo.
+«Y luego mi cabeza empieza a darle vueltas.»
+Se sentaron en la colina a mirar las estrellas.
+Milo suspiró largo y suave.
+«Busquemos una canción de cuna», dijo Zoe.
+«En algún lugar del prado tiene que haber una.»
+Así que salieron a buscar una melodía tranquila.
+Pip se despertó y fue dando saltitos a su lado.
+Pronto oyeron un sonido suave y burbujeante junto al viejo estanque.
+Era Fiona, la rana, que tarareaba para sí misma.
+«Fiona, ¿conoces alguna canción de cuna?», preguntó Zoe.
+«Sí», dijo Fiona. «Se la tarareo a las ondas del agua.»
+Empezó a tararear, grave y despacio.
+Cuac, cuac, cuac, como tamborcitos diminutos.
+Milo escuchaba con los ojos medio cerrados.
+«Es preciosa», dijo. «Pero sigo completamente despierto.»
+«Preguntemos a los demás», dijo Zoe.
+«Quizá alguien tenga otra canción.»
+Caminaron de puntillas por el sendero bajo los árboles.
+Las hojas susurraban suavemente sobre ellos.
+«Chis, escucha», dijo Milo.
+«El viento también canta.»
+Se detuvieron a escuchar la brisa.
+Sonaba como un largo y suave chiss.
+«Es un sonido bonito», dijo Milo.
+«Pero necesito una cosa más.»
+«¿Qué necesitas?», preguntó Pip.
+Milo pensó durante un buen rato.
+Junto al sendero, un búho adormilado los miró parpadeando.
+«Uu», dijo con suavidad. «Buenas noches, viajeros.»
+Zoe pensó en todos los sonidos que habían oído.
+Cada uno era amable, pero cada uno estaba solo.
+«Necesito una canción con mis amigos dentro», dijo Milo.
+«Así no me sentiré tan solo en el silencio.»
+Zoe sonrió y le apretó la patita.
+«Entonces haremos nuestra propia canción de cuna.»
+Zoe tarareó una melodía lenta y somnolienta.
+Pip añadió un silbido diminuto y centelleante.
+Desde el otro lado del prado, se unió el croar de Fiona.
+Y a lo lejos, Bruno golpeaba con la cola como un tambor suave.
+Cada amigo añadió un sonido a la canción.
+Pronto toda la noche cantaba junta.
+Milo cerró los ojos y escuchó.
+Ya no se sentía solo.
+«Ya no hay tanto silencio», susurró.
+«Está lleno de amigos.»
+Su respiración se volvió lenta y tranquila.
+Su naricita se movió y luego se quedó quieta.
+Zoe lo arropó con cuidado con una manta de hojas.
+Pip se acurrucó junto a Milo.
+Fiona croó un último y diminuto buenas noches.
+Bruno saludó con la cola desde el sendero.
+Las estrellas titilaban al ritmo de la canción.
+Todo el prado estaba suave y en calma.
+Zoe susurró: «Dulces sueños, Milo.
+Esta noche hasta el silencio es un amigo.»
 Buenas noches, Zoe. Buenas noches, Milo.
-Buenas noches, Fiona, Pip y Bruno. Dormid bien."""}
-import sys
-en=[l for l in open('lines.txt').read().split('\n') if l]
-for k,v in L.items():
-    ls=v.split('\n');assert len(ls)==len(en),(k,len(ls),len(en))
-print('counts ok')
+Buenas noches, Pip, Fiona y Bruno. Que durmáis bien."""
