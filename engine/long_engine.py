@@ -2,44 +2,45 @@ import math, sys, os, subprocess, wave, numpy as np, pickle
 src=open('r2.py').read(); exec(src[:src.index('SR=44100')])
 SR=44100
 # scene: (setting, action, "sentence|sentence", sounds[(t,kind)])
-S=[('meadow','title','Zoe and Milo, and the Lullaby Walk.',[(1,'chirp')]),
-('dusk','wake','The evening was warm, and the meadow was very quiet.|Zoe and Milo were walking home for bedtime.',[(3,'f'),(6,'h')]),
-('dusk','walk','Zoe was so sleepy that her tail dragged in the grass.|Pip was already dozing on Milo’s back.',[(1,'steps'),(4,'f'),(7,'peep')]),
-('dusk','walk','But Milo was not sleepy at all.|His eyes were wide open, and his mind was busy.',[(1,'h'),(5,'steps')]),
-('night','walk','“I cannot sleep,” said Milo.|“The night is too quiet.”',[(1,'h'),(4,'wind')]),
-('night','walk','“Too quiet?” asked Zoe.|“Quiet is usually the best part of bedtime.”',[(1,'f'),(4,'f')]),
-('night','walk','“Every little sound makes me listen,” said Milo.|“And then my head starts to wonder.”',[(1,'h'),(5,'h')]),
-('night','sit','They sat on the hill and looked at the stars.|Milo sighed a long, soft sigh.',[(2,'twinkle'),(6,'sad')]),
-('night','sit','“Let us find a lullaby,” said Zoe.|“Somewhere in the meadow, there must be one.”',[(1,'f'),(5,'f')]),
-('night','walk','So they set off to look for a gentle song.|Pip woke up and hopped along beside them.',[(1,'steps'),(4,'peep'),(7,'steps')]),
-('dusk','frogidle','Soon they heard a soft, bubbly sound by the old pond.|It was Fiona the frog, humming to herself.',[(1,'wind'),(5,'ribbit')]),
-('dusk','frogidle','“Fiona, do you know a lullaby?” asked Zoe.|“I do,” said Fiona. “I hum it to the ripples.”',[(1,'f'),(5,'ribbit')]),
-('dusk','frogidle','She began to hum, low and slow.|Ribbit, ribbit, ribbit, like tiny drums.',[(1,'ribbit'),(4,'ribbit'),(7,'ribbit')]),
-('dusk','frogidle','Milo listened with his eyes half closed.|“It is lovely,” he said. “But I am still wide awake.”',[(1,'ribbit'),(5,'h')]),
-('night','walk','“Let us ask the others,” said Zoe.|“Maybe someone has a different song.”',[(1,'f'),(5,'steps')]),
-('night','walk','They tiptoed along the path under the trees.|The leaves whispered softly above them.',[(1,'steps'),(4,'wind'),(7,'steps')]),
-('night','walk','“Shh, listen,” said Milo.|“The wind is singing too.”',[(1,'h'),(4,'wind')]),
-('night','sit','They stopped and listened to the breeze.|It sounded like a long, gentle shhh.',[(1,'wind'),(5,'wind')]),
-('night','sit','“That is a nice sound,” said Milo.|“But I need one more thing.”',[(1,'h'),(5,'h')]),
-('night','walk','“What do you need?” asked Pip.|Milo thought for a long time.',[(1,'peep'),(5,'wind')]),
-('night','walk','Along the path, a sleepy owl blinked down at them.|“Hoo,” he said softly. “Goodnight, travellers.”',[(1,'hoot'),(5,'hoot')]),
-('night','walk','Zoe thought about all the sounds they had heard.|Each one was kind, but each one was alone.',[(1,'f'),(5,'wind')]),
-('night','walk','“I need a song with my friends in it,” said Milo.|“Then I will not feel so alone in the quiet.”',[(1,'h'),(5,'h')]),
-('night','walk','Zoe smiled and squeezed his paw.|“Then we will make our own lullaby.”',[(1,'f'),(5,'f'),(7,'twinkle')]),
-('night','sit','Zoe hummed a slow, sleepy tune.|Pip added a tiny, twinkling whistle.',[(1,'f'),(4,'peep'),(6,'twinkle')]),
-('night','sit','From far across the meadow, Fiona’s ribbit joined in.|And far away, Bruno tapped his tail like a soft drum.',[(2,'ribbit'),(5,'beaver'),(7,'beaver')]),
-('night','sit','Each friend added a sound to the song.|Soon the whole night was singing together.',[(1,'peep'),(3,'ribbit'),(5,'twinkle'),(7,'wind')]),
-('night','sit','Milo closed his eyes and listened.|He did not feel alone anymore.',[(2,'twinkle'),(6,'ribbit')]),
-('night','sit','“It is not too quiet now,” he whispered.|“It is full of friends.”',[(1,'h'),(5,'h')]),
-('night','sit','His breathing grew slow and calm.|His little nose twitched, and then it stopped.',[(2,'wind'),(6,'snore')]),
-('night','sit','Zoe gently covered him with a leaf blanket.|Pip tucked himself in beside Milo.',[(1,'f'),(5,'peep')]),
-('night','sit','Fiona croaked a last tiny goodnight.|Bruno waved his tail from the path.',[(1,'ribbit'),(5,'beaver')]),
-('night','sit','The stars twinkled in time with the song.|The whole meadow was soft and still.',[(2,'twinkle'),(5,'hoot'),(8,'twinkle')]),
-('night','sit','Zoe whispered, “Sweet dreams, Milo.|Even the quiet is a friend tonight.”',[(1,'f'),(5,'f'),(8,'snore')]),
-('night','end','Goodnight, Zoe. Goodnight, Milo.|Goodnight, Pip and Fiona and Bruno. Sleep tight.',[(4,'ribbit'),(6,'snore'),(8,'snore')]),
+S=[('snow','title','Zoe and Milo, and the Christmas Star.',[(1,'chirp')]),
+('snowdusk','wake','It was Christmas Eve, and soft snow was falling on the meadow.|Zoe and Milo were walking through it, feeling cozy and bright.',[(3,'f'),(6,'h')]),
+('snow','walk','Milo was carrying something small and golden.|Pip peeked over his shoulder, very curious.',[(1,'steps'),(4,'h'),(7,'peep')]),
+('snow','walk','“It is a star,” said Milo. “I made it from golden paper.”|“I want to put it on top of a Christmas tree.”',[(1,'h'),(5,'h')]),
+('snow','walk','“A Christmas tree?” asked Zoe. “What a lovely idea.”|“I know a perfect little pine tree on the hill.”',[(1,'f'),(5,'f'),(7,'steps')]),
+('snowforest','walk','They walked between the snowy trees, one slow step at a time.|The snow squeaked softly under their paws.',[(1,'steps'),(4,'steps'),(7,'steps')]),
+('snow','xmas0','At last they found the little pine tree.|It stood alone in the snow, quiet and a bit plain.',[(1,'wind'),(5,'f')]),
+('snow','xmas0','“It needs something pretty,” said Zoe.|“Let us decorate it for Christmas.”',[(1,'f'),(4,'f')]),
+('snow','xmas0','“But we have no ornaments,” said Milo.|“Maybe we can find some in the forest.”',[(1,'h'),(5,'h')]),
+('snowforest','walk','They searched under the bushes and along the paths.|Zoe found red berries, bright as little lanterns.',[(1,'steps'),(5,'f'),(8,'steps')]),
+('snowforest','walk','Milo found pinecones, round and brown and cozy.|Pip found a shiny icicle hanging from a twig.',[(1,'h'),(5,'peep'),(8,'twinkle')]),
+('snow','xmas1','They hung the berries and the pinecones on the branches.|Pip placed the icicle right at the front.',[(2,'peep'),(6,'twinkle')]),
+('snow','xmas1','Little by little, the tree began to look cheerful.|“Now it is ready for the star,” said Milo.',[(1,'twinkle'),(5,'h')]),
+('snow','xmas1','Milo took out his golden star and held it up high.|But just then, a gust of wind swept across the hill.',[(1,'h'),(5,'wind')]),
+('snow','walk','Whoosh! The wind lifted the star out of his paws.|It floated away, over the snow and into the forest.',[(1,'wind'),(5,'wind')]),
+('snowforest','walk','“Oh no,” whispered Milo. “My star!”|His voice was small, and his eyes were wet.',[(1,'h'),(5,'sad')]),
+('snowforest','walk','“Do not worry,” said Zoe. “We will follow it.”|“We will find it together.”',[(1,'f'),(5,'f'),(7,'steps')]),
+('snowforest','walk','They followed tiny golden flecks along the path.|But soon the flecks were gone, and the forest grew dim.',[(1,'steps'),(5,'wind')]),
+('snowdusk','sit','The sun slipped away, and the sky turned pink and purple.|Milo sat down in the snow and sighed.',[(2,'wind'),(6,'sad')]),
+('snowdusk','sit','“Maybe it is gone forever,” he said.|“Maybe the tree will never have its star.”',[(1,'h'),(5,'h')]),
+('snowdusk','sit','Zoe sat close beside him to keep him warm.|“Even if we do not find it, we made the tree pretty.”',[(1,'f'),(5,'f')]),
+('snownight','owl','Just then, a soft voice came from a high branch.|“Hoo, hoo. Why are you sitting in the cold?”',[(1,'hoot'),(5,'hoot')]),
+('snownight','owl','It was the wise old owl, with big, kind eyes.|“We lost a golden star,” said Milo.',[(1,'hoot'),(5,'h')]),
+('snownight','owl','“A golden star?” said the owl. “I saw a little light near the old stump.”|“It was shining like a tiny moon.”',[(1,'hoot'),(6,'twinkle')]),
+('snownight','walk','Zoe and Milo thanked the owl and hurried along.|Pip flew ahead to show the way.',[(1,'f'),(4,'steps'),(7,'peep')]),
+('snownight','starfind','There, in a soft pile of snow, something was glowing.|It was the star, and the moon had made it shine.',[(2,'twinkle'),(6,'twinkle')]),
+('snownight','starget','Milo picked it up gently with both paws.|One corner was a little bent, but it was still golden.',[(1,'h'),(5,'twinkle')]),
+('snownight','sit','“I am sorry it is bent,” said Milo.|“It is perfect,” said Zoe. “It has been on an adventure.”',[(1,'h'),(5,'f')]),
+('snownight','xmas2','Back at the little pine, the tree was too tall for Milo to reach.|So Pip took the star in his beak and flew up high.',[(1,'steps'),(5,'peep'),(8,'twinkle')]),
+('snownight','xmas3','Pip set the golden star right on top of the tree.|And all at once, the whole tree began to glow.',[(2,'twinkle'),(5,'twinkle'),(8,'peep')]),
+('snownight','xmas4','Zoe had a little surprise for her friends.|She had tucked three tiny gifts behind the tree.',[(1,'f'),(5,'twinkle')]),
+('snownight','xmas4','Milo opened his gift and found a warm, knitted scarf.|“Thank you,” he said, and wrapped it around his neck.',[(2,'h'),(6,'h')]),
+('snownight','xmas4','“But the best gift,” said Milo, “is having friends to search with.”|“And a star that came home.”',[(1,'h'),(6,'twinkle')]),
+('snownight','sit','They sat together under the shining tree.|The owl hooted softly, and Pip snuggled close.',[(2,'hoot'),(6,'peep')]),
+('snownight','sit','Snowflakes drifted down like tiny feathers.|Everything was calm, and warm, and kind.',[(2,'twinkle'),(6,'wind'),(8,'snore')]),
+('snownight','end','Merry Christmas, Zoe. Merry Christmas, Milo.|Merry Christmas to everyone. Sleep tight.',[(4,'twinkle'),(6,'snore'),(8,'snore')]),
 ]
 # narration
-if os.path.exists("long6/sp.pkl"): speech=pickle.load(open("long6/sp.pkl","rb"))
+if os.path.exists("long7/sp.pkl"): speech=pickle.load(open("long7/sp.pkl","rb"))
 else:
     from kokoro_onnx import Kokoro
     k=Kokoro("/home/claude/tts/kokoro-v1.0.onnx","/home/claude/tts/voices-v1.0.bin");speech=[]
@@ -49,7 +50,7 @@ else:
             a,sr=k.create(l,voice="af_heart",speed=.86,lang="en-us")
             parts.append(np.interp(np.arange(int(len(a)*SR/sr))*sr/SR,np.arange(len(a)),a).astype(np.float32))
         speech.append(parts)
-    pickle.dump(speech,open("long6/sp.pkl","wb"))
+    pickle.dump(speech,open("long7/sp.pkl","wb"))
 DUR=[];CAP=[]
 for sc,p in zip(S,speech):
     at=.7;c_=[]
@@ -188,6 +189,31 @@ def flakes(x,st,T,layer):
     for n in range(90 if layer==0 else 22):
         px=((n*173+layer*61)%1980+math.sin(T*.8+n)*45)%1980-30;py=((n*97+layer*131)%1150+T*(70+(n%5)*22)*(1 if layer==0 else 1.7))%1150-40
         r=(2.5+(n%4))*(1 if layer==0 else 2.2);x.new_sub_path();x.arc(px,py,r,0,6.29);rgb(x,"FFFFFF",.9);x.fill()
+
+def star5(x,cx,cy,R,col,rot=0):
+    pts=[]
+    for n in range(10):
+        r=R if n%2==0 else R*.45;an=rot-math.pi/2+n*math.pi/5;pts.append((cx+r*math.cos(an),cy+r*math.sin(an)))
+    poly(x,pts,col)
+ORN=[(-75,-50),(60,-55),(-30,-90),(30,-110),(-55,-150),(40,-160),(-10,-190),(-35,-240),(30,-250),(0,-300),(-18,-330)]
+def xtree(x,px,by,k,deco,lights,T):
+    pine(x,px,by,k,"3F7A4F")
+    n_=int(len(ORN)*deco)
+    for n,(ox,oy) in enumerate(ORN[:n_]):
+        qx,qy=px+ox*k,by+oy*k
+        if lights>0:
+            g=lights*(.7+.3*math.sin(T*3+n*1.3));x.arc(qx,qy,30*k*g,0,6.29);rgb(x,["FFE08A","FF9E9E","9EE0FF"][n%3],.28*lights);x.fill()
+        if n%3==1: ell(x,qx,qy,9*k,13*k,"8B5A2B");ell(x,qx,qy-4*k,6*k,5*k,"A8794A")
+        elif n%3==2: poly(x,[(qx-5*k,qy-14*k),(qx+5*k,qy-14*k),(qx,qy+16*k)],"DCEFFF")
+        else: ell(x,qx,qy,10*k,10*k,"D7352F");ell(x,qx-3*k,qy-3*k,3*k,3*k,"FFB0A8")
+def gift(x,gx,gy,w,h,col,rb,glow=0):
+    x.rectangle(gx-w/2,gy-h,w,h);rgb(x,col);x.fill()
+    x.rectangle(gx-6,gy-h,12,h);rgb(x,rb);x.fill();x.rectangle(gx-w/2,gy-h/2-6,w,12);rgb(x,rb);x.fill()
+    ell(x,gx-12,gy-h-8,14,9,rb,-.4);ell(x,gx+12,gy-h-8,14,9,rb,.4)
+def starglow(x,sx,sy,R,g,T):
+    gg=g*(.9+.1*math.sin(T*3))
+    for r_,al in ((R*5,.10),(R*3.2,.16),(R*2,.26)): x.arc(sx,sy,r_*gg,0,6.29);rgb(x,"FFE98A",al*g);x.fill()
+    star5(x,sx,sy,R,"FFD84A",math.sin(T*1.5)*.08)
 def draw_long0(x,sc,t,d,T):
     st,a=sc[0],sc[1]
     scenery(x,st,T,a);flakes(x,st,T,0);weather(x,st,T,0)
@@ -255,6 +281,34 @@ def draw_long0(x,sc,t,d,T):
             x.select_font_face("DejaVu Sans",c.FONT_SLANT_NORMAL,c.FONT_WEIGHT_BOLD)
             for n in range(3):
                 p=(T*.35+n/3)%1;x.set_font_size(34+p*40);rgb(x,"FFFFFF",1-p);x.move_to(900+p*150,700-p*250);x.show_text("z")
+    elif a.startswith("xmas"):
+        lv=int(a[4]);tx=1500;ty=830;kk=1.5
+        F(520,850,"happy" if lv>=3 else "ok");M(830,855,"happy" if lv>=3 else "ok",dr=1)
+        deco=0 if lv==0 else (min(1,t/(d*.8)) if lv==1 and sc[2].startswith("They hung") else 1)
+        lights=0 if lv<3 else (min(1,t/3) if lv==3 else 1)
+        xtree(x,tx,ty,kk,deco,lights,T)
+        if lv==4:
+            for gx,gy,w,h,c1,c2 in [(tx-230,890,78,64,"D7352F","FFE066"),(tx+190,895,84,70,"3F8F5A","FFFFFF"),(tx+300,885,60,52,"5B7FDE","FFE066")]: gift(x,gx,gy,w,h,c1,c2)
+        if lv==2:
+            u=ease(t/(d*.75));sx=lerp(980,tx,u);sy=lerp(560,ty-kk*400-8,u)
+            pip(x,sx-45,sy+30,T,fly=u<1,k=1.0)
+            if u>=1: starglow(x,tx,ty-kk*400-8,38,.5,T)
+            else: star5(x,sx,sy,34,"FFD84A",T*2)
+        else:
+            if lv==1: pip(x,960,560+math.sin(T*3)*30,T,fly=1)
+            elif lv==0: pip(x,960,600+math.sin(T*3)*30,T,fly=1)
+            else: pip(x,1100,640+math.sin(T*3)*30,T,fly=1,k=1.0)
+            if lv>=3: starglow(x,tx,ty-kk*400-8,38,lights,T)
+            elif lv==1 and t>d*.65: star5(x,920,760,26,"FFD84A",0)
+    elif a in("starfind","starget"):
+        gx=1560;gy=840
+        for n_,(bx,rx,ry) in enumerate([(gx,170,60),(gx-120,110,40),(gx+130,100,38)]): ell(x,bx,gy+30,rx,ry,"EAF2FA");ell(x,bx,gy+20,rx*.95,ry*.8,"FFFFFF")
+        if a=="starfind":
+            k_=min(1,t/(d-1));F(lerp(150,800,k_),850,"ok",k_<1);M(lerp(-120,520,k_),855,"ok",k_<1);pip(x,lerp(0,1200,k_),620+math.sin(T*3)*20,T,fly=1)
+            starglow(x,gx,gy-30,34,.4+.6*min(1,t/4),T)
+        else:
+            F(900,850,"happy");M(1230,855,"happy");pip(x,1050,640,T,fly=1)
+            starglow(x,1230+ (0 if t<3 else 0),700,34,.9,T) if t<d*.55 else starglow(x,1230+70,760,30,.8,T)
     elif a=="pipin":
         k=ease(t/4);F(560,850,"ok");M(1350,855,"ok",dr=-1);pip(x,lerp(2100,960,k),lerp(150,800,k)+math.sin(T*3)*(1-k)*40,T,"ok",k=1.5,fly=t<4)
     elif a=="idle":
@@ -309,7 +363,10 @@ def draw_long(x,sc,t,d,T):
     SH[0]=False;draw_long0(x,sc,t,d,T)
     i=S.index(sc);st,a=sc[0],sc[1]
     if a=="party" and st in("rainbow","pond"): frog(x,900,850,T,"happy");beaver(x,1700,900,T,False)
-    if a in("sit","end") and i>=30: frog(x,1330,850,T,"happy");beaver(x,1700,900,T,False)
+    if a in("sit","end") and i>=33:
+        xtree(x,1650,830,1.3,1,1,T);starglow(x,1650,830-1.3*400-8,34,1,T);owl(x,1280,420,T)
+        for gx,gy,w,h,c1,c2 in [(1480,890,70,58,"D7352F","FFE066"),(1830,895,74,62,"3F8F5A","FFFFFF")]: gift(x,gx,gy,w,h,c1,c2)
+    if a in("sit","end") and i>=999: frog(x,1330,850,T,"happy");beaver(x,1700,900,T,False)
     fireflies_overlay(x,i,t,d,T)
     flakes(x,st,T,1);weather(x,st,T,1)
 
@@ -396,12 +453,12 @@ def frame(s,i,t):
     if f>0: x.set_source_rgba(0,0,0,min(1,f));x.paint()
     s.flush()
 def render(i):
-    out=f"long6/s{i:02d}.mp4"
+    out=f"long7/s{i:02d}.mp4"
     if os.path.exists(out): return
     s=c.ImageSurface(c.FORMAT_ARGB32,W,H)
-    p=subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt bgra -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -threads 1 long6/tmp{i}.mp4".split(),stdin=subprocess.PIPE)
+    p=subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt bgra -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -threads 1 long7/tmp{i}.mp4".split(),stdin=subprocess.PIPE)
     for n in range(int(DUR[i]*FPS)): frame(s,i,n/FPS);p.stdin.write(bytes(s.get_data()))
-    p.stdin.close();assert p.wait()==0;os.rename(f"long6/tmp{i}.mp4",out)
+    p.stdin.close();assert p.wait()==0;os.rename(f"long7/tmp{i}.mp4",out)
 def sound():
     code=src[src.index('def sfx'):src.index('speech=voice()')]
     g={"np":np,"SR":SR};exec(code,g);old=g["sfx"];rng=np.random.default_rng(3)
@@ -450,18 +507,18 @@ def sound():
     act=(np.abs(v)>.01).astype(float);cs=np.concatenate([[0],np.cumsum(act)]);h=SR//6;idx=np.arange(N)
     act=np.clip((cs[np.minimum(N,idx+h)]-cs[np.maximum(0,idx-h)])/h,0,1)
     v*=.8/np.abs(v).max();mix=v+m*(.75-.42*act)+fx*(1-.45*act);mix*=min(1,.95/np.abs(mix).max());mix[-SR*3:]*=np.linspace(1,0,SR*3)
-    w=wave.open("long6/a.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype(np.int16).tobytes());w.close()
+    w=wave.open("long7/a.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype(np.int16).tobytes());w.close()
 if __name__=="__main__":
     cmd=sys.argv[1]
     if cmd=="test":
         print("total",start[-1])
         s=c.ImageSurface(c.FORMAT_ARGB32,W,H)
         ids=[int(a) for a in sys.argv[2:]]
-        for n,i in enumerate(ids): frame(s,i,DUR[i]*.7);s.write_to_png(f"long6/t{n}.png")
+        for n,i in enumerate(ids): frame(s,i,DUR[i]*.7);s.write_to_png(f"long7/t{n}.png")
         rows=(len(ids)+2)//3
-        subprocess.run(f"ffmpeg -v error -y -i long6/t%d.png -vf scale=640:-1,tile=3x{rows} -frames:v 1 long6/sheet.png",shell=True,check=True)
+        subprocess.run(f"ffmpeg -v error -y -i long7/t%d.png -vf scale=640:-1,tile=3x{rows} -frames:v 1 long7/sheet.png",shell=True,check=True)
     elif cmd=="render":
         for i in range(int(sys.argv[2]),len(S),2): render(i)
     else:
-        sound();open("long6/l.txt","w").write("".join(f"file 's{i:02d}.mp4'\n" for i in range(len(S))))
-        subprocess.run("ffmpeg -v error -y -f concat -safe 0 -i long6/l.txt -i long6/a.wav -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart long6/Zoe_Milo_Lullaby_Walk.mp4",shell=True,check=True)
+        sound();open("long7/l.txt","w").write("".join(f"file 's{i:02d}.mp4'\n" for i in range(len(S))))
+        subprocess.run("ffmpeg -v error -y -f concat -safe 0 -i long7/l.txt -i long7/a.wav -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart long7/Zoe_Milo_Christmas_Star.mp4",shell=True,check=True)

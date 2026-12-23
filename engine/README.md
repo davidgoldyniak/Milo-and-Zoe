@@ -32,3 +32,7 @@ Copy engine/long_engine.py to work dir as longN.py; replace "long5/" paths with 
 - engine/long_engine.py is now the episode 6 file; engine/r2.py (helpers, fox/hedgehog drawing, old sfx) was missing from the repo and was reconstructed in ep6 - keep it next to the engine (copy both to the work dir, mkdir long6, speech cache is long6/sp.pkl: delete it after changing the story).
 - The engine has scene-index specific code (frogidle index 26, beaver when frogidle index>=19, frog+beaver in sit/end at index>=30, lodge/snowman actions). Safe actions: title, wake, walk, sit, end, frogidle (early), meet (meadow/rain only). fireflies_overlay is a no-op now.
 - Subtitles: translations_example.py is now the ep6 text (dict T, 69 lines = title + 2 per scene); SRT timings from CAP/start/DUR.
+
+## Update (ep7 learnings)
+- engine/long_engine.py is now the episode 7 file (Christmas, long7/ paths). New helpers: star5, xtree, gift, starglow; new actions xmas0-xmas4 (tree: bare, decorated, star flies up, lit, gifts) and starfind/starget; sit/end after index 33 draw the lit tree + owl. gen_subs.py (SRT from CAP + translations_example.py = ep7 text, 71 lines) and thumb7.py are included; story text of ep7 in story_ep7.py. From now on: winter/snow themes only (snow, snowforest, snowdusk, snownight settings).
+- Scene indexes are still hard-coded (xmas overlay i>=33, lodge/snowman dicts). Check `test` sheet after every story change.
