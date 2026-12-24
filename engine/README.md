@@ -36,3 +36,7 @@ Copy engine/long_engine.py to work dir as longN.py; replace "long5/" paths with 
 ## Update (ep7 learnings)
 - engine/long_engine.py is now the episode 7 file (Christmas, long7/ paths). New helpers: star5, xtree, gift, starglow; new actions xmas0-xmas4 (tree: bare, decorated, star flies up, lit, gifts) and starfind/starget; sit/end after index 33 draw the lit tree + owl. gen_subs.py (SRT from CAP + translations_example.py = ep7 text, 71 lines) and thumb7.py are included; story text of ep7 in story_ep7.py. From now on: winter/snow themes only (snow, snowforest, snowdusk, snownight settings).
 - Scene indexes are still hard-coded (xmas overlay i>=33, lodge/snowman dicts). Check `test` sheet after every story change.
+
+## Update (ep8 learnings)
+- engine/long_engine.py is now the episode 8 file (Sleepy Bear, long8/ paths; story_ep8.py, trans8.py, gen_subs8.py, thumb8.py). New: bear(), den(), sleepbear() and actions bear, bearsad, bearden0-3 (den bed/door progress is keyed to scene indexes 18,19,24 - check `test`). sit/end overlay (den + sleeping bear) starts at DENFROM=30. New sfx "bear". Pip/Milo/Zoe layout as before. patch8.py is the one-off script that produced it from the ep7 file.
+- Work dir used: copy long_engine.py as longN.py and r2.py; mkdir longN; kokoro model files via curl from the github release.
