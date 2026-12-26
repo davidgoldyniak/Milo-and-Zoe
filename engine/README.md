@@ -40,3 +40,9 @@ Copy engine/long_engine.py to work dir as longN.py; replace "long5/" paths with 
 ## Update (ep8 learnings)
 - engine/long_engine.py is now the episode 8 file (Sleepy Bear, long8/ paths; story_ep8.py, trans8.py, gen_subs8.py, thumb8.py). New: bear(), den(), sleepbear() and actions bear, bearsad, bearden0-3 (den bed/door progress is keyed to scene indexes 18,19,24 - check `test`). sit/end overlay (den + sleeping bear) starts at DENFROM=30. New sfx "bear". Pip/Milo/Zoe layout as before. patch8.py is the one-off script that produced it from the ep7 file.
 - Work dir used: copy long_engine.py as longN.py and r2.py; mkdir longN; kokoro model files via curl from the github release.
+
+## Update (ep9/ep10 learnings)
+- ep9 = Little Snowman (long9.py), ep10 = Winter Lantern (long10.py; story, trans10.py, gen_subs10.py, thumb10.py). For a new episode copy longN.py -> long(N+1).py via sed (long9/ -> long10/ paths), replace the list S; set SNOWFROM=999 if the story has no snowman scenes. Safe actions: title, wake, walk, slide, owl, sit, fire, end.
+- Kokoro model: curl from github release into /home/claude/tts. Render ~3 min with 2 parallel `render 0/1` processes.
+- Studio flow works: details page "Zobrazit viac" (ytcp-button#toggle-button) -> AI radio "Ano" -> video language dropdown -> Ulozit (ytcp-button#save). Subtitles: add languages via "Pridat jazyk" (scroll_to the option ref, click), then per row hover + click pencil at x~655, click "Nahrat subor" (300,205), "Pokracovat" (800,379), file_upload into the last dialog file-input, "Zverejnit" (1087,79).
+- TikTok upload: file-input is the `button type=file` in the tabpanel; AI toggle at "Obsah vytvoreny pomocou AI" after "Zobrazit viac".
